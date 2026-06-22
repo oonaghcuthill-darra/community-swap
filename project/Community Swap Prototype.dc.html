@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<style>
+*{box-sizing:border-box}
+body{margin:0}
+input.cream::placeholder{color:#a39d94}
+input.dark::placeholder{color:rgba(235,235,245,0.3)}
+::-webkit-scrollbar{width:0;height:0}
+</style>
+<script src="./image-slot.js"></script>
+</helmet>
+
+<div style="width:max-content;min-width:100%;min-height:100vh;box-sizing:border-box;padding:48px;background:#0c0c0e;font-family:'Figtree',system-ui,sans-serif;color:#fff">
+
+  <div style="max-width:820px;margin-bottom:8px">
+    <div style="font-size:12.5px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#ff000a">Community Swap · full core flow</div>
+    <h1 style="font-size:38px;font-weight:800;margin:12px 0 14px;letter-spacing:-0.03em;line-height:1.04">Sign up → list → discover → swap → message → review</h1>
+    <p style="font-size:16px;line-height:1.6;color:rgba(235,235,245,0.6);margin:0 0 22px;max-width:680px">The whole MVP loop, one consistent system. Neutral screens use the cream <b style="color:#fff">Background</b>; listing pages are <b style="color:#fff">directed by their card</b> — cooked (red) drives a deep maroon page, produce blue, preserve yellow. Every phone below is live and interactive.</p>
+    <div style="display:flex;gap:30px;flex-wrap:wrap;align-items:flex-start">
+      <div>
+        <div style="font-size:11px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:rgba(235,235,245,0.35);margin-bottom:9px">Palette</div>
+        <div style="display:flex;gap:9px">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:5px"><div style="width:34px;height:34px;border-radius:9px;background:#ff000a"></div><span style="font-size:10px;color:rgba(235,235,245,0.4)">cooked</span></div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:5px"><div style="width:34px;height:34px;border-radius:9px;background:#7897d7"></div><span style="font-size:10px;color:rgba(235,235,245,0.4)">produce</span></div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:5px"><div style="width:34px;height:34px;border-radius:9px;background:#dacf00"></div><span style="font-size:10px;color:rgba(235,235,245,0.4)">preserve</span></div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:5px"><div style="width:34px;height:34px;border-radius:9px;background:#f5efea;border:1px solid rgba(255,255,255,0.14)"></div><span style="font-size:10px;color:rgba(235,235,245,0.4)">cream</span></div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:5px"><div style="width:34px;height:34px;border-radius:9px;background:#630000"></div><span style="font-size:10px;color:rgba(235,235,245,0.4)">maroon</span></div>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:11px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:rgba(235,235,245,0.35);margin-bottom:9px">Type</div>
+        <div style="display:flex;align-items:baseline;gap:12px"><div style="font-size:23px;font-weight:800;line-height:1;color:#fff">Figtree</div><div style="font-size:23px;font-family:'Instrument Serif',serif;font-style:italic;color:rgba(235,235,245,0.7)">+ Instrument Serif</div></div>
+        <div style="font-size:12.5px;color:rgba(235,235,245,0.5);margin-top:5px">Humanist sans UI · serif accent on media cards</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 1 ===================== -->
+  <div style="margin:48px 0 20px;max-width:820px">
+    <div style="display:flex;align-items:baseline;gap:12px">
+      <span style="font-size:13px;font-weight:800;color:#000;background:#fff;width:26px;height:26px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;line-height:1">1</span>
+      <h2 style="font-size:24px;font-weight:800;margin:0;letter-spacing:-0.02em">Create a listing</h2>
+      <span style="font-size:13px;color:rgba(235,235,245,0.4)">— neutral screen · cream background</span>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:44px;align-items:flex-start">
+
+    <!-- ---------- PHONE 1 : Create listing (LIGHT / CREAM) ---------- -->
+    <div style="flex:none;width:384px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14px;font-weight:800;color:#fff">Create listing</span>
+        <span style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45">Cream neutral surface, bold category colors, red primary action.</span>
+      </div>
+      <x-import component="IOSDevice" from="./ios-frame.jsx" hint-size="384px,812px">
+        <div style="position:relative;height:100%;display:flex;flex-direction:column;background:#f5efea;font-family:'Figtree',system-ui,sans-serif">
+          <div style="height:5px;width:38px;border-radius:999px;background:rgba(0,0,0,0.18);position:absolute;top:11px;left:50%;transform:translateX(-50%);z-index:60"></div>
+
+          <div style="padding:56px 16px 8px;display:flex;align-items:center;justify-content:space-between">
+            <div style="display:flex;align-items:center;gap:7px">
+              <div style="width:34px;height:34px;border-radius:999px;background:linear-gradient(150deg,#fff,#e7e0d6);box-shadow:0 1px 3px rgba(0,0,0,0.12)"></div>
+              <div style="width:24px;height:24px;border-radius:999px;background:rgba(0,0,0,0.06);display:flex;align-items:center;justify-content:center"><svg width="10" height="7" viewBox="0 0 10 7"><path d="M1 1l4 4 4-4" stroke="rgba(28,27,25,0.55)" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+            </div>
+            <div style="font-size:17px;font-weight:700;color:#1c1b19">New listing</div>
+            <div onClick="{{cPost}}" style="{{cConfirmStyle}}"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke="{{cConfirmTick}}" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+          </div>
+
+          <div style="flex:1;overflow:auto;padding:10px 16px 120px">
+
+            <image-slot id="listing-cover" shape="rect" fit="cover" placeholder="Add a prep photo — taken while cooking, builds trust" style="width:100%;height:188px;display:block;border-radius:22px;--is-fill:rgba(0,0,0,0.015);background:repeating-linear-gradient(45deg,#ece5da,#ece5da 10px,#f3ede4 10px,#f3ede4 20px)"></image-slot>
+
+            <input class="cream" value="{{cName}}" onChange="{{cSetName}}" placeholder="Listing name" style="width:100%;box-sizing:border-box;margin-top:20px;padding:6px 2px;border:none;background:transparent;font-size:26px;font-weight:700;letter-spacing:-0.02em;font-family:inherit;color:#1c1b19;outline:none" />
+
+            <div style="display:flex;gap:9px;margin-top:14px">
+              <div onClick="{{cCatCooked.onClick}}" style="{{cCatCooked.style}}"><div style="width:15px;height:15px;border-radius:4px;background:#ff000a;flex-shrink:0"></div>Cooked</div>
+              <div onClick="{{cCatProduce.onClick}}" style="{{cCatProduce.style}}"><div style="width:15px;height:15px;border-radius:999px;background:#7897d7;flex-shrink:0"></div>Produce</div>
+              <div onClick="{{cCatPreserve.onClick}}" style="{{cCatPreserve.style}}"><div style="width:13px;height:16px;border-radius:3px 3px 4px 4px;background:#dacf00;flex-shrink:0"></div>Preserve</div>
+            </div>
+
+            <div style="margin-top:18px;border-radius:18px;background:#fff;border:1px solid rgba(0,0,0,0.07);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,0.03)">
+              <div style="display:flex;align-items:center;gap:12px;padding:15px 15px">
+                <svg width="20" height="20" viewBox="0 0 24 24" style="flex-shrink:0"><path d="M4 7h16M4 12h16M4 17h10" stroke="#8a8578" stroke-width="1.8" stroke-linecap="round" /></svg>
+                <span style="flex:1;font-size:15.5px;color:#1c1b19">Quantity</span>
+                <div style="display:flex;align-items:center;gap:11px">
+                  <div onClick="{{cDec}}" style="width:30px;height:30px;border-radius:999px;background:rgba(0,0,0,0.05);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="13" height="13" viewBox="0 0 24 24"><path d="M5 12h14" stroke="#1c1b19" stroke-width="2.4" stroke-linecap="round" /></svg></div>
+                  <span style="min-width:74px;text-align:center;font-size:14.5px;color:#1c1b19"><b style="font-size:16px">{{cQty}}</b> <span style="color:#8a8578">{{cUnit}}</span></span>
+                  <div onClick="{{cInc}}" style="width:30px;height:30px;border-radius:999px;background:rgba(0,0,0,0.05);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="13" height="13" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="#1c1b19" stroke-width="2.4" stroke-linecap="round" /></svg></div>
+                </div>
+              </div>
+              <div style="height:1px;background:rgba(0,0,0,0.07);margin-left:47px"></div>
+              <div style="display:flex;align-items:center;gap:12px;padding:15px 15px;cursor:pointer">
+                <svg width="20" height="20" viewBox="0 0 24 24" style="flex-shrink:0"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z" stroke="#8a8578" stroke-width="1.8" fill="none" /><circle cx="12" cy="10" r="2.4" stroke="#8a8578" stroke-width="1.8" fill="none" /></svg>
+                <div style="flex:1"><div style="font-size:15.5px;color:#1c1b19">Greenford</div><div style="font-size:12px;color:#a39d94">Pickup area · adjustable per listing</div></div>
+                <svg width="8" height="14" viewBox="0 0 8 14" style="flex-shrink:0"><path d="M1 1l5.5 6L1 13" stroke="#bbb4a8" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </div>
+              <div style="height:1px;background:rgba(0,0,0,0.07);margin-left:47px"></div>
+              <div style="display:flex;align-items:center;gap:12px;padding:15px 15px;cursor:pointer">
+                <svg width="20" height="20" viewBox="0 0 24 24" style="flex-shrink:0"><rect x="4" y="5" width="16" height="14" rx="2.5" stroke="#8a8578" stroke-width="1.8" fill="none" /><path d="M8 10h8M8 14h5" stroke="#8a8578" stroke-width="1.8" stroke-linecap="round" /></svg>
+                <span style="flex:1;font-size:15.5px;color:#a39d94">Add a note (optional)</span>
+              </div>
+            </div>
+
+            <div style="font-size:13px;font-weight:600;color:#8a8578;margin:22px 4px 11px">Dietary tags</div>
+            <div style="display:flex;flex-wrap:wrap;gap:9px">
+              <sc-for list="{{cTags}}" as="t" hint-placeholder-count="5"><div style="{{t.style}}" onClick="{{t.onClick}}">{{t.label}}</div></sc-for>
+            </div>
+
+            <div style="font-size:13px;font-weight:600;color:#8a8578;margin:24px 4px 11px">Visibility</div>
+            <div style="border-radius:18px;background:#fff;border:1px solid rgba(0,0,0,0.07);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,0.03)">
+              <div style="display:flex;align-items:center;gap:12px;padding:15px 15px">
+                <svg width="20" height="20" viewBox="0 0 24 24" style="flex-shrink:0"><circle cx="12" cy="12" r="8.5" stroke="#8a8578" stroke-width="1.8" fill="none" /><path d="M3.5 12h17M12 3.5c2.5 2.4 2.5 14.6 0 17M12 3.5c-2.5 2.4-2.5 14.6 0 17" stroke="#8a8578" stroke-width="1.5" fill="none" /></svg>
+                <span style="flex:1;font-size:15.5px;color:#1c1b19">Neighbours only</span>
+                <span style="font-size:14px;color:#8a8578">Within {{cRadius}} km</span>
+              </div>
+              <div style="height:1px;background:rgba(0,0,0,0.07);margin-left:47px"></div>
+              <div style="display:flex;align-items:center;gap:12px;padding:15px 15px">
+                <svg width="20" height="20" viewBox="0 0 24 24" style="flex-shrink:0"><circle cx="12" cy="12" r="3" stroke="#8a8578" stroke-width="1.8" fill="none" /><circle cx="12" cy="12" r="8.5" stroke="#c4bdb1" stroke-width="1.5" fill="none" stroke-dasharray="2 3" /></svg>
+                <span style="flex:1;font-size:15.5px;color:#1c1b19">Radius</span>
+                <div style="display:flex;align-items:center;gap:11px">
+                  <div onClick="{{cRadDec}}" style="width:30px;height:30px;border-radius:999px;background:rgba(0,0,0,0.05);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="13" height="13" viewBox="0 0 24 24"><path d="M5 12h14" stroke="#1c1b19" stroke-width="2.4" stroke-linecap="round" /></svg></div>
+                  <span style="min-width:46px;text-align:center;font-size:15px;font-weight:600;color:#1c1b19">{{cRadius}} km</span>
+                  <div onClick="{{cRadInc}}" style="width:30px;height:30px;border-radius:999px;background:rgba(0,0,0,0.05);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="13" height="13" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="#1c1b19" stroke-width="2.4" stroke-linecap="round" /></svg></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div style="position:absolute;left:0;right:0;bottom:0;padding:14px 16px 32px;background:linear-gradient(to top,#f5efea 70%,rgba(245,239,234,0));z-index:5">
+            <button onClick="{{cPost}}" style="{{cPostStyle}}">{{cPostLabel}}</button>
+          </div>
+
+          <sc-if value="{{cPosted}}" hint-placeholder-val="{{false}}">
+            <div style="position:absolute;inset:0;background:#f5efea;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 30px">
+              <div style="width:76px;height:76px;border-radius:999px;background:#7897d7;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(120,151,215,0.4)"><svg width="36" height="36" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+              <div style="font-size:24px;font-weight:800;margin-top:22px;color:#1c1b19;letter-spacing:-0.02em">Posted to your block</div>
+              <div style="font-size:14.5px;color:#6f6a63;margin-top:9px;line-height:1.5;max-width:260px">Neighbours within {{cRadius}} km can see <b style="color:#1c1b19">{{cPrevTitle}}</b> now. We'll ping you when someone proposes a swap.</div>
+              <div onClick="{{cReset}}" style="margin-top:28px;padding:13px 24px;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,0.1);font-size:15px;font-weight:700;color:#1c1b19;cursor:pointer">List something else</div>
+            </div>
+          </sc-if>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- notes column -->
+    <div style="flex:none;width:300px;padding-top:46px">
+      <div style="font-size:13px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:rgba(235,235,245,0.35);margin-bottom:16px">Palette in play</div>
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#f5efea;flex-shrink:0"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Cream is the canvas</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Neutral screens (create, browse) sit on #F5EFEA — warm and calm, lets food colour lead.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#ff000a;flex-shrink:0"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Red = cooked + primary</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">The Cooked category doubles as the primary action colour — Post listing &amp; the ✓.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:16px;height:16px;border-radius:5px;background:#7897d7;flex-shrink:0;margin:0 8px"></div><div style="width:16px;height:16px;border-radius:5px;background:#dacf00;flex-shrink:0;margin:0 8px 0 -14px"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Blue &amp; yellow categories</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Produce blue, Preserve yellow — three confident primaries, Bauhaus-ish.</div></div></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===================== SECTION 2 ===================== -->
+  <div style="margin:64px 0 20px;max-width:820px">
+    <div style="display:flex;align-items:baseline;gap:12px">
+      <span style="font-size:13px;font-weight:800;color:#000;background:#fff;width:26px;height:26px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;line-height:1">2</span>
+      <h2 style="font-size:24px;font-weight:800;margin:0;letter-spacing:-0.02em">Listing detail → propose a swap</h2>
+      <span style="font-size:13px;color:rgba(235,235,245,0.4)">— page colour directed by the card</span>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:44px;align-items:flex-start">
+
+    <!-- ---------- PHONE 2 : Listing detail + propose (IMAGE-DIRECTED) ---------- -->
+    <div style="flex:none;width:384px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14px;font-weight:800;color:#fff">Listing detail · propose swap</span>
+        <span style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45">Red card → deep maroon page. A produce listing would tint blue, a preserve one yellow.</span>
+      </div>
+      <x-import component="IOSDevice" from="./ios-frame.jsx" dark="true" hint-size="384px,812px">
+        <div style="position:relative;height:100%;display:flex;flex-direction:column;background:linear-gradient(180deg,#5c0a10 0%,#2e0207 40%,#140003 100%);font-family:'Figtree',system-ui,sans-serif;overflow:hidden">
+
+          <div style="flex:1;overflow:auto">
+            <div style="padding:56px 16px 10px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10">
+              <div style="width:42px;height:42px;border-radius:999px;background:rgba(92,10,16,0.55);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="11" height="18" viewBox="0 0 11 18"><path d="M9 1L2 9l7 8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+              <div style="width:42px;height:42px;border-radius:999px;background:rgba(92,10,16,0.55);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="17" height="17" viewBox="0 0 24 24"><path d="M12 15V4M12 4L8 8M12 4l4 4M5 13v5a2 2 0 002 2h10a2 2 0 002-2v-5" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+            </div>
+
+            <div style="padding:4px 16px 0">
+              <div style="position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(160deg,#ff000a 0%,#9e0006 100%);height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center">
+                <image-slot id="listing-cover" readonly="true" shape="rect" fit="cover" style="position:absolute;inset:0;width:100%;height:100%;display:block"></image-slot>
+                <div style="position:absolute;top:14px;left:14px;background:rgba(0,0,0,0.34);backdrop-filter:blur(6px);color:#fff;font-size:11.5px;font-weight:700;padding:6px 12px;border-radius:999px">Cooked meal</div>
+                <div style="position:absolute;top:14px;right:14px;background:rgba(0,0,0,0.34);backdrop-filter:blur(6px);color:#fff;font-size:11.5px;font-weight:700;padding:6px 11px;border-radius:999px;display:flex;align-items:center;gap:6px"><div style="width:7px;height:7px;border-radius:999px;background:#dacf00"></div>0.4 km</div>
+                <div style="font-family:'Instrument Serif',serif;font-size:58px;line-height:0.92;color:#f5efea;text-align:center;letter-spacing:0.01em;text-shadow:0 2px 18px rgba(0,0,0,0.28)">Thai Green<br />Curry</div>
+                <div style="width:74px;height:74px;border-radius:999px;border:3px solid rgba(245,239,234,0.85);margin-top:22px;display:flex;align-items:center;justify-content:center"><div style="width:42px;height:42px;border-radius:999px;background:rgba(245,239,234,0.85)"></div></div>
+                <div style="position:absolute;bottom:0;left:0;right:0;padding:11px;background:rgba(0,0,0,0.24);backdrop-filter:blur(6px);text-align:center;font-size:13px;font-weight:600;color:#f5efea;letter-spacing:0.04em">⟡ Made fresh this afternoon ⟡</div>
+              </div>
+
+              <div style="font-size:28px;font-weight:800;letter-spacing:-0.025em;margin-top:20px;line-height:1.1;color:#f5efea">Thai green curry</div>
+
+              <div style="display:flex;align-items:center;gap:9px;margin-top:13px;cursor:pointer">
+                <div style="width:26px;height:26px;border-radius:7px;background:#ff000a;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff;flex-shrink:0">M</div>
+                <span style="font-size:15px;font-weight:600;color:rgba(245,239,234,0.85)">Maya · Greenford</span>
+                <svg width="7" height="12" viewBox="0 0 8 14"><path d="M1 1l5.5 6L1 13" stroke="rgba(245,239,234,0.5)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </div>
+
+              <div style="font-size:15px;color:rgba(245,239,234,0.6);margin-top:14px">3 portions · in your container or mine</div>
+              <div style="display:inline-flex;align-items:center;gap:8px;margin-top:13px;padding:7px 13px;border-radius:999px;background:#3a0006;border:1px solid rgba(255,0,10,0.4);color:#ff000a;font-size:14px;font-weight:700">
+                <svg width="14" height="16" viewBox="0 0 16 18"><path d="M3 1h10M3 17h10M4 1c0 5 8 5 8 8s-8 3-8 8M12 1c0 5-8 5-8 8s8 3 8 8" stroke="#ff000a" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                2 portions left
+              </div>
+
+              <div style="display:flex;gap:9px;margin-top:18px">
+                <button onClick="{{dOpen}}" style="flex:1.3;padding:14px 8px;border-radius:15px;border:none;background:#f5efea;color:#1c1b19;font-size:15.5px;font-weight:700;font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:7px"><svg width="17" height="17" viewBox="0 0 24 24"><path d="M7 7h11l-3-3M17 17H6l3 3" stroke="#1c1b19" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>Propose swap</button>
+                <div style="flex:1;padding:14px 8px;border-radius:15px;background:rgba(245,239,234,0.1);border:1px solid rgba(245,239,234,0.14);color:#f5efea;font-size:15px;font-weight:600;text-align:center;cursor:pointer">Message</div>
+                <div style="width:52px;border-radius:15px;background:rgba(245,239,234,0.1);border:1px solid rgba(245,239,234,0.14);color:#f5efea;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.7" fill="#f5efea" /><circle cx="12" cy="12" r="1.7" fill="#f5efea" /><circle cx="19" cy="12" r="1.7" fill="#f5efea" /></svg></div>
+              </div>
+
+              <div style="height:1px;background:rgba(245,239,234,0.12);margin:24px 0 0"></div>
+              <div style="font-size:13px;font-weight:600;color:rgba(245,239,234,0.45);margin:18px 0 12px">Pickup</div>
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:13px">
+                <div><div style="font-size:17px;font-weight:700;color:#f5efea">Meet halfway</div><div style="font-size:14px;color:rgba(245,239,234,0.5);margin-top:2px">Elm Street Park · ~7 min each</div></div>
+                <div style="text-align:right"><div style="font-size:14px;color:rgba(245,239,234,0.5)">☾ Clear</div><div style="font-size:14px;color:rgba(245,239,234,0.5)">16°C</div></div>
+              </div>
+              <div style="position:relative;height:150px;border-radius:16px;overflow:hidden;border:1px solid rgba(245,239,234,0.1);background:#241016">
+                <div style="position:absolute;width:96px;height:64px;border-radius:9px;background:#33161d;top:14px;left:18px"></div>
+                <div style="position:absolute;width:74px;height:52px;border-radius:9px;background:#2b1018;bottom:16px;right:24px"></div>
+                <div style="position:absolute;width:58px;height:58px;border-radius:9px;background:#33161d;bottom:12px;left:30px"></div>
+                <div style="position:absolute;top:0;bottom:0;left:47%;width:7px;background:#3d1b22;opacity:0.95"></div>
+                <div style="position:absolute;left:0;right:0;top:54%;height:7px;background:#3d1b22;opacity:0.95"></div>
+                <div style="position:absolute;top:26px;left:32px;width:18px;height:18px;border-radius:999px;background:#ff000a;border:3px solid #241016;box-shadow:0 2px 5px rgba(0,0,0,0.4)"></div>
+                <div style="position:absolute;bottom:28px;right:42px;width:18px;height:18px;border-radius:999px;background:#7897d7;border:3px solid #241016;box-shadow:0 2px 5px rgba(0,0,0,0.4)"></div>
+                <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:999px;background:#f5efea;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,0.5)"><div style="width:9px;height:9px;border-radius:999px;background:#1c1b19"></div></div>
+              </div>
+
+              <div style="height:1px;background:rgba(245,239,234,0.12);margin:24px 0 0"></div>
+              <div style="font-size:13px;font-weight:600;color:rgba(245,239,234,0.45);margin:18px 0 12px">Why this is trusted</div>
+              <div style="display:flex;flex-direction:column;gap:11px">
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>Photos taken during prep</div>
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>0.4 km away — meet in minutes</div>
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>★ 4.9 · 23 completed swaps, all reviewed</div>
+              </div>
+
+              <div style="height:1px;background:rgba(245,239,234,0.12);margin:24px 0 0"></div>
+              <div style="font-size:13px;font-weight:600;color:rgba(245,239,234,0.45);margin:18px 0 10px">About</div>
+              <div style="font-size:14.5px;line-height:1.6;color:rgba(245,239,234,0.7);padding-bottom:30px">Big batch made with homegrown chillies and Thai basil — mild-medium heat, kid-friendly, contains nuts. Happy to swap for fresh bread, jam, or garden herbs.</div>
+            </div>
+          </div>
+
+          <div style="position:absolute;left:50%;transform:translateX(-50%);bottom:24px;z-index:8;display:flex;gap:4px;padding:7px;border-radius:999px;background:rgba(46,8,12,0.6);backdrop-filter:blur(16px) saturate(160%);border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 28px rgba(0,0,0,0.45)">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px;background:rgba(245,239,234,0.14)"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V19a1 1 0 001 1h10a1 1 0 001-1V9.5" stroke="#f5efea" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg><span style="font-size:10.5px;font-weight:600;color:#f5efea">Home</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" stroke="rgba(245,239,234,0.55)" stroke-width="1.7" fill="none" /><path d="M15 9l-2 4-4 2 2-4 4-2z" fill="rgba(245,239,234,0.55)" /></svg><span style="font-size:10.5px;font-weight:600;color:rgba(245,239,234,0.55)">Discover</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 6a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2H9l-4 4V6z" stroke="rgba(245,239,234,0.55)" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg><span style="font-size:10.5px;font-weight:600;color:rgba(245,239,234,0.55)">Swaps</span></div>
+          </div>
+
+          <sc-if value="{{dSheet}}" hint-placeholder-val="{{false}}">
+            <div style="position:absolute;inset:0;z-index:40">
+              <div onClick="{{dClose}}" style="position:absolute;inset:0;background:rgba(0,0,0,0.55)"></div>
+              <div style="position:absolute;left:0;right:0;bottom:0;background:#1c0d0f;border-radius:26px 26px 0 0;padding:10px 16px 30px;border-top:1px solid rgba(255,255,255,0.08)">
+                <div style="width:38px;height:5px;border-radius:999px;background:rgba(245,239,234,0.2);margin:2px auto 16px"></div>
+                <div style="font-size:20px;font-weight:800;color:#f5efea;letter-spacing:-0.01em">Offer one of yours</div>
+                <div style="font-size:14px;color:rgba(245,239,234,0.55);margin:5px 0 16px">Pick an item to offer Maya in exchange.</div>
+                <div style="display:flex;flex-direction:column;gap:9px">
+                  <sc-for list="{{dItems}}" as="it" hint-placeholder-count="3">
+                    <div onClick="{{it.onClick}}" style="{{it.style}}">
+                      <div style="width:34px;height:34px;border-radius:9px;background:{{it.dot}};flex-shrink:0"></div>
+                      <div style="flex:1"><div style="font-size:15px;font-weight:700;color:#f5efea">{{it.name}}</div><div style="font-size:12px;color:rgba(245,239,234,0.5)">{{it.catLabel}}</div></div>
+                      <div style="{{it.radio}}"><sc-if value="{{it.sel}}" hint-placeholder-val="{{false}}"><svg width="11" height="11" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></sc-if></div>
+                    </div>
+                  </sc-for>
+                </div>
+                <button onClick="{{dSend}}" style="{{dSendStyle}};margin-top:18px">Send proposal</button>
+              </div>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{dDone}}" hint-placeholder-val="{{false}}">
+            <div style="position:absolute;inset:0;background:linear-gradient(180deg,#1d2742 0%,#0e1426 60%,#080b16 100%);z-index:50;display:flex;flex-direction:column;padding:72px 22px 30px;overflow:auto">
+              <div style="display:flex;flex-direction:column;align-items:center;text-align:center">
+                <div style="width:76px;height:76px;border-radius:999px;background:#7897d7;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(120,151,215,0.45)"><svg width="36" height="36" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+                <div style="font-size:24px;font-weight:800;margin-top:20px;color:#f5efea;letter-spacing:-0.02em">Proposal sent to Maya</div>
+                <div style="font-size:14.5px;color:rgba(245,239,234,0.6);margin-top:9px;line-height:1.5;max-width:280px">She'll get a notification. Here's a spot halfway between you to save the back-and-forth.</div>
+              </div>
+              <div style="margin-top:24px;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.04)">
+                <div style="position:relative;height:150px;background:#101728">
+                  <div style="position:absolute;width:96px;height:64px;border-radius:9px;background:#1a2540;top:14px;left:18px"></div>
+                  <div style="position:absolute;width:74px;height:52px;border-radius:9px;background:#161d33;bottom:16px;right:24px"></div>
+                  <div style="position:absolute;width:58px;height:58px;border-radius:9px;background:#1a2540;bottom:12px;left:30px"></div>
+                  <div style="position:absolute;top:0;bottom:0;left:47%;width:7px;background:#222d4a;opacity:0.95"></div>
+                  <div style="position:absolute;left:0;right:0;top:54%;height:7px;background:#222d4a;opacity:0.95"></div>
+                  <div style="position:absolute;top:26px;left:32px;width:18px;height:18px;border-radius:999px;background:#ff000a;border:3px solid #101728"></div>
+                  <div style="position:absolute;bottom:28px;right:42px;width:18px;height:18px;border-radius:999px;background:#7897d7;border:3px solid #101728"></div>
+                  <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:999px;background:#f5efea;display:flex;align-items:center;justify-content:center"><div style="width:9px;height:9px;border-radius:999px;background:#1c1b19"></div></div>
+                </div>
+                <div style="padding:14px 15px;display:flex;align-items:center;gap:11px">
+                  <div style="width:34px;height:34px;border-radius:10px;background:#f5efea;display:flex;align-items:center;justify-content:center;flex-shrink:0"><div style="width:9px;height:9px;border-radius:999px;background:#1c1b19"></div></div>
+                  <div style="flex:1"><div style="font-size:14.5px;font-weight:700;color:#f5efea">Meet halfway · Elm Street Park</div><div style="font-size:12.5px;color:rgba(245,239,234,0.5)">~7 min walk from each of you</div></div>
+                </div>
+              </div>
+              <div style="display:flex;gap:10px;margin-top:18px">
+                <div style="flex:1;text-align:center;padding:14px;border-radius:14px;background:#f5efea;color:#1c1b19;font-size:15px;font-weight:700;cursor:pointer">Message Maya</div>
+                <div onClick="{{dReset}}" style="padding:14px 20px;text-align:center;border-radius:14px;background:rgba(245,239,234,0.1);border:1px solid rgba(245,239,234,0.14);color:#f5efea;font-size:15px;font-weight:700;cursor:pointer">Done</div>
+              </div>
+            </div>
+          </sc-if>
+
+        </div>
+      </x-import>
+    </div>
+
+    <!-- ---------- PHONE 2b : Produce listing (BLUE-DIRECTED) ---------- -->
+    <div style="flex:none;width:384px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14px;font-weight:800;color:#fff">Same screen · produce listing</span>
+        <span style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45">Blue card → deep navy page. Identical layout, colour driven entirely by category.</span>
+      </div>
+      <x-import component="IOSDevice" from="./ios-frame.jsx" dark="true" hint-size="384px,812px">
+        <div style="position:relative;height:100%;display:flex;flex-direction:column;background:linear-gradient(180deg,#1d2742 0%,#0e1426 40%,#070a14 100%);font-family:'Figtree',system-ui,sans-serif;overflow:hidden">
+
+          <div style="flex:1;overflow:auto">
+            <div style="padding:56px 16px 10px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10">
+              <div style="width:42px;height:42px;border-radius:999px;background:rgba(29,39,66,0.6);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="11" height="18" viewBox="0 0 11 18"><path d="M9 1L2 9l7 8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+              <div style="width:42px;height:42px;border-radius:999px;background:rgba(29,39,66,0.6);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="17" height="17" viewBox="0 0 24 24"><path d="M12 15V4M12 4L8 8M12 4l4 4M5 13v5a2 2 0 002 2h10a2 2 0 002-2v-5" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+            </div>
+
+            <div style="padding:4px 16px 0">
+              <div style="position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(160deg,#7897d7 0%,#3f5da3 100%);height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center">
+                <div style="position:absolute;top:14px;left:14px;background:rgba(0,0,0,0.32);backdrop-filter:blur(6px);color:#fff;font-size:11.5px;font-weight:700;padding:6px 12px;border-radius:999px">Produce</div>
+                <div style="position:absolute;top:14px;right:14px;background:rgba(0,0,0,0.32);backdrop-filter:blur(6px);color:#fff;font-size:11.5px;font-weight:700;padding:6px 11px;border-radius:999px;display:flex;align-items:center;gap:6px"><div style="width:7px;height:7px;border-radius:999px;background:#dacf00"></div>0.9 km</div>
+                <div style="font-family:'Instrument Serif',serif;font-size:50px;line-height:0.94;color:#f5efea;text-align:center;letter-spacing:0.01em;text-shadow:0 2px 18px rgba(0,0,0,0.25)">Garden Basil<br />&amp; Mint</div>
+                <div style="width:74px;height:74px;border-radius:999px;border:3px solid rgba(245,239,234,0.85);margin-top:22px;display:flex;align-items:center;justify-content:center"><div style="width:42px;height:42px;border-radius:999px;background:rgba(245,239,234,0.85)"></div></div>
+                <div style="position:absolute;bottom:0;left:0;right:0;padding:11px;background:rgba(0,0,0,0.22);backdrop-filter:blur(6px);text-align:center;font-size:13px;font-weight:600;color:#f5efea;letter-spacing:0.04em">⟡ Cut this morning ⟡</div>
+              </div>
+
+              <div style="font-size:28px;font-weight:800;letter-spacing:-0.025em;margin-top:20px;line-height:1.1;color:#f5efea">Garden basil &amp; mint</div>
+
+              <div style="display:flex;align-items:center;gap:9px;margin-top:13px;cursor:pointer">
+                <div style="width:26px;height:26px;border-radius:7px;background:#7897d7;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff;flex-shrink:0">D</div>
+                <span style="font-size:15px;font-weight:600;color:rgba(245,239,234,0.85)">Dev · Hanwell</span>
+                <svg width="7" height="12" viewBox="0 0 8 14"><path d="M1 1l5.5 6L1 13" stroke="rgba(245,239,234,0.5)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </div>
+
+              <div style="font-size:15px;color:rgba(245,239,234,0.6);margin-top:14px">4 bunches · tied with twine, no spray</div>
+              <div style="display:inline-flex;align-items:center;gap:8px;margin-top:13px;padding:7px 13px;border-radius:999px;background:#16243f;border:1px solid rgba(120,151,215,0.4);color:#a8c0ea;font-size:14px;font-weight:700">
+                <svg width="14" height="16" viewBox="0 0 16 18"><path d="M3 1h10M3 17h10M4 1c0 5 8 5 8 8s-8 3-8 8M12 1c0 5-8 5-8 8s8 3 8 8" stroke="#a8c0ea" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                3 bunches left
+              </div>
+
+              <div style="display:flex;gap:9px;margin-top:18px">
+                <button onClick="{{d2Open}}" style="flex:1.3;padding:14px 8px;border-radius:15px;border:none;background:#f5efea;color:#1c1b19;font-size:15.5px;font-weight:700;font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:7px"><svg width="17" height="17" viewBox="0 0 24 24"><path d="M7 7h11l-3-3M17 17H6l3 3" stroke="#1c1b19" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>Propose swap</button>
+                <div style="flex:1;padding:14px 8px;border-radius:15px;background:rgba(245,239,234,0.1);border:1px solid rgba(245,239,234,0.14);color:#f5efea;font-size:15px;font-weight:600;text-align:center;cursor:pointer">Message</div>
+                <div style="width:52px;border-radius:15px;background:rgba(245,239,234,0.1);border:1px solid rgba(245,239,234,0.14);color:#f5efea;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.7" fill="#f5efea" /><circle cx="12" cy="12" r="1.7" fill="#f5efea" /><circle cx="19" cy="12" r="1.7" fill="#f5efea" /></svg></div>
+              </div>
+
+              <div style="height:1px;background:rgba(245,239,234,0.12);margin:24px 0 0"></div>
+              <div style="font-size:13px;font-weight:600;color:rgba(245,239,234,0.45);margin:18px 0 12px">Pickup</div>
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:13px">
+                <div><div style="font-size:17px;font-weight:700;color:#f5efea">Meet halfway</div><div style="font-size:14px;color:rgba(245,239,234,0.5);margin-top:2px">Brent Lodge Park · ~9 min each</div></div>
+                <div style="text-align:right"><div style="font-size:14px;color:rgba(245,239,234,0.5)">☾ Clear</div><div style="font-size:14px;color:rgba(245,239,234,0.5)">16°C</div></div>
+              </div>
+              <div style="position:relative;height:150px;border-radius:16px;overflow:hidden;border:1px solid rgba(245,239,234,0.1);background:#101728">
+                <div style="position:absolute;width:96px;height:64px;border-radius:9px;background:#1a2540;top:14px;left:18px"></div>
+                <div style="position:absolute;width:74px;height:52px;border-radius:9px;background:#161d33;bottom:16px;right:24px"></div>
+                <div style="position:absolute;width:58px;height:58px;border-radius:9px;background:#1a2540;bottom:12px;left:30px"></div>
+                <div style="position:absolute;top:0;bottom:0;left:47%;width:7px;background:#222d4a;opacity:0.95"></div>
+                <div style="position:absolute;left:0;right:0;top:54%;height:7px;background:#222d4a;opacity:0.95"></div>
+                <div style="position:absolute;top:26px;left:32px;width:18px;height:18px;border-radius:999px;background:#7897d7;border:3px solid #101728;box-shadow:0 2px 5px rgba(0,0,0,0.4)"></div>
+                <div style="position:absolute;bottom:28px;right:42px;width:18px;height:18px;border-radius:999px;background:#ff000a;border:3px solid #101728;box-shadow:0 2px 5px rgba(0,0,0,0.4)"></div>
+                <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:999px;background:#f5efea;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,0.5)"><div style="width:9px;height:9px;border-radius:999px;background:#1c1b19"></div></div>
+              </div>
+
+              <div style="height:1px;background:rgba(245,239,234,0.12);margin:24px 0 0"></div>
+              <div style="font-size:13px;font-weight:600;color:rgba(245,239,234,0.45);margin:18px 0 12px">Why this is trusted</div>
+              <div style="display:flex;flex-direction:column;gap:11px">
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>Photos taken in the garden</div>
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>0.9 km away — quick pickup</div>
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>★ 4.8 · 11 completed swaps, all reviewed</div>
+              </div>
+
+              <div style="height:1px;background:rgba(245,239,234,0.12);margin:24px 0 0"></div>
+              <div style="font-size:13px;font-weight:600;color:rgba(245,239,234,0.45);margin:18px 0 10px">About</div>
+              <div style="font-size:14.5px;line-height:1.6;color:rgba(245,239,234,0.7);padding-bottom:30px">Cut fresh from the back-garden beds this morning — big fragrant bunches of basil and mint, no spray. Happy to swap for eggs, a loaf, or anything from the kitchen.</div>
+            </div>
+          </div>
+
+          <div style="position:absolute;left:50%;transform:translateX(-50%);bottom:24px;z-index:8;display:flex;gap:4px;padding:7px;border-radius:999px;background:rgba(14,20,38,0.62);backdrop-filter:blur(16px) saturate(160%);border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 28px rgba(0,0,0,0.45)">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px;background:rgba(245,239,234,0.14)"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V19a1 1 0 001 1h10a1 1 0 001-1V9.5" stroke="#f5efea" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg><span style="font-size:10.5px;font-weight:600;color:#f5efea">Home</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" stroke="rgba(245,239,234,0.55)" stroke-width="1.7" fill="none" /><path d="M15 9l-2 4-4 2 2-4 4-2z" fill="rgba(245,239,234,0.55)" /></svg><span style="font-size:10.5px;font-weight:600;color:rgba(245,239,234,0.55)">Discover</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 6a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2H9l-4 4V6z" stroke="rgba(245,239,234,0.55)" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg><span style="font-size:10.5px;font-weight:600;color:rgba(245,239,234,0.55)">Swaps</span></div>
+          </div>
+
+          <sc-if value="{{d2Sheet}}" hint-placeholder-val="{{false}}">
+            <div style="position:absolute;inset:0;z-index:40">
+              <div onClick="{{d2Close}}" style="position:absolute;inset:0;background:rgba(0,0,0,0.55)"></div>
+              <div style="position:absolute;left:0;right:0;bottom:0;background:#0f1729;border-radius:26px 26px 0 0;padding:10px 16px 30px;border-top:1px solid rgba(255,255,255,0.08)">
+                <div style="width:38px;height:5px;border-radius:999px;background:rgba(245,239,234,0.2);margin:2px auto 16px"></div>
+                <div style="font-size:20px;font-weight:800;color:#f5efea;letter-spacing:-0.01em">Offer one of yours</div>
+                <div style="font-size:14px;color:rgba(245,239,234,0.55);margin:5px 0 16px">Pick an item to offer Dev in exchange.</div>
+                <div style="display:flex;flex-direction:column;gap:9px">
+                  <sc-for list="{{d2Items}}" as="it" hint-placeholder-count="3">
+                    <div onClick="{{it.onClick}}" style="{{it.style}}">
+                      <div style="width:34px;height:34px;border-radius:9px;background:{{it.dot}};flex-shrink:0"></div>
+                      <div style="flex:1"><div style="font-size:15px;font-weight:700;color:#f5efea">{{it.name}}</div><div style="font-size:12px;color:rgba(245,239,234,0.5)">{{it.catLabel}}</div></div>
+                      <div style="{{it.radio}}"><sc-if value="{{it.sel}}" hint-placeholder-val="{{false}}"><svg width="11" height="11" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></sc-if></div>
+                    </div>
+                  </sc-for>
+                </div>
+                <button onClick="{{d2Send}}" style="{{d2SendStyle}};margin-top:18px">Send proposal</button>
+              </div>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{d2Done}}" hint-placeholder-val="{{false}}">
+            <div style="position:absolute;inset:0;background:linear-gradient(180deg,#1d2742 0%,#0e1426 60%,#080b16 100%);z-index:50;display:flex;flex-direction:column;padding:72px 22px 30px;overflow:auto">
+              <div style="display:flex;flex-direction:column;align-items:center;text-align:center">
+                <div style="width:76px;height:76px;border-radius:999px;background:#7897d7;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(120,151,215,0.45)"><svg width="36" height="36" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+                <div style="font-size:24px;font-weight:800;margin-top:20px;color:#f5efea;letter-spacing:-0.02em">Proposal sent to Dev</div>
+                <div style="font-size:14.5px;color:rgba(245,239,234,0.6);margin-top:9px;line-height:1.5;max-width:280px">He'll get a notification. Here's a spot halfway between you to save the back-and-forth.</div>
+              </div>
+              <div style="margin-top:24px;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.04)">
+                <div style="position:relative;height:150px;background:#101728">
+                  <div style="position:absolute;width:96px;height:64px;border-radius:9px;background:#1a2540;top:14px;left:18px"></div>
+                  <div style="position:absolute;width:74px;height:52px;border-radius:9px;background:#161d33;bottom:16px;right:24px"></div>
+                  <div style="position:absolute;width:58px;height:58px;border-radius:9px;background:#1a2540;bottom:12px;left:30px"></div>
+                  <div style="position:absolute;top:0;bottom:0;left:47%;width:7px;background:#222d4a;opacity:0.95"></div>
+                  <div style="position:absolute;left:0;right:0;top:54%;height:7px;background:#222d4a;opacity:0.95"></div>
+                  <div style="position:absolute;top:26px;left:32px;width:18px;height:18px;border-radius:999px;background:#7897d7;border:3px solid #101728"></div>
+                  <div style="position:absolute;bottom:28px;right:42px;width:18px;height:18px;border-radius:999px;background:#ff000a;border:3px solid #101728"></div>
+                  <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:999px;background:#f5efea;display:flex;align-items:center;justify-content:center"><div style="width:9px;height:9px;border-radius:999px;background:#1c1b19"></div></div>
+                </div>
+                <div style="padding:14px 15px;display:flex;align-items:center;gap:11px">
+                  <div style="width:34px;height:34px;border-radius:10px;background:#f5efea;display:flex;align-items:center;justify-content:center;flex-shrink:0"><div style="width:9px;height:9px;border-radius:999px;background:#1c1b19"></div></div>
+                  <div style="flex:1"><div style="font-size:14.5px;font-weight:700;color:#f5efea">Meet halfway · Brent Lodge Park</div><div style="font-size:12.5px;color:rgba(245,239,234,0.5)">~9 min walk from each of you</div></div>
+                </div>
+              </div>
+              <div style="display:flex;gap:10px;margin-top:18px">
+                <div style="flex:1;text-align:center;padding:14px;border-radius:14px;background:#f5efea;color:#1c1b19;font-size:15px;font-weight:700;cursor:pointer">Message Dev</div>
+                <div onClick="{{d2Reset}}" style="padding:14px 20px;text-align:center;border-radius:14px;background:rgba(245,239,234,0.1);border:1px solid rgba(245,239,234,0.14);color:#f5efea;font-size:15px;font-weight:700;cursor:pointer">Done</div>
+              </div>
+            </div>
+          </sc-if>
+
+        </div>
+      </x-import>
+    </div>
+
+    <!-- ---------- PHONE 2c : Preserve listing (YELLOW-DIRECTED) ---------- -->
+    <div style="flex:none;width:384px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14px;font-weight:800;color:#fff">Same screen · preserve listing</span>
+        <span style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45">Yellow card → deep olive page. Third category, same layout untouched.</span>
+      </div>
+      <x-import component="IOSDevice" from="./ios-frame.jsx" dark="true" hint-size="384px,812px">
+        <div style="position:relative;height:100%;display:flex;flex-direction:column;background:linear-gradient(180deg,#3a3717 0%,#1e1c0a 40%,#0e0d05 100%);font-family:'Figtree',system-ui,sans-serif;overflow:hidden">
+
+          <div style="flex:1;overflow:auto">
+            <div style="padding:56px 16px 10px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10">
+              <div style="width:42px;height:42px;border-radius:999px;background:rgba(58,55,23,0.6);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="11" height="18" viewBox="0 0 11 18"><path d="M9 1L2 9l7 8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+              <div style="width:42px;height:42px;border-radius:999px;background:rgba(58,55,23,0.6);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="17" height="17" viewBox="0 0 24 24"><path d="M12 15V4M12 4L8 8M12 4l4 4M5 13v5a2 2 0 002 2h10a2 2 0 002-2v-5" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+            </div>
+
+            <div style="padding:4px 16px 0">
+              <div style="position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(160deg,#dacf00 0%,#a99e08 100%);height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center">
+                <div style="position:absolute;top:14px;left:14px;background:rgba(0,0,0,0.32);backdrop-filter:blur(6px);color:#fff;font-size:11.5px;font-weight:700;padding:6px 12px;border-radius:999px">Preserve</div>
+                <div style="position:absolute;top:14px;right:14px;background:rgba(0,0,0,0.32);backdrop-filter:blur(6px);color:#fff;font-size:11.5px;font-weight:700;padding:6px 11px;border-radius:999px;display:flex;align-items:center;gap:6px"><div style="width:7px;height:7px;border-radius:999px;background:#fff"></div>1.3 km</div>
+                <div style="font-family:'Instrument Serif',serif;font-size:52px;line-height:0.94;color:#2a2603;text-align:center;letter-spacing:0.01em;text-shadow:0 1px 10px rgba(255,255,255,0.18)">Damson<br />Jam</div>
+                <div style="width:74px;height:74px;border-radius:999px;border:3px solid rgba(42,38,3,0.78);margin-top:22px;display:flex;align-items:center;justify-content:center"><div style="width:42px;height:42px;border-radius:999px;background:rgba(42,38,3,0.78)"></div></div>
+                <div style="position:absolute;bottom:0;left:0;right:0;padding:11px;background:rgba(0,0,0,0.2);backdrop-filter:blur(6px);text-align:center;font-size:13px;font-weight:600;color:#f5efea;letter-spacing:0.04em">⟡ Last summer's fruit ⟡</div>
+              </div>
+
+              <div style="font-size:28px;font-weight:800;letter-spacing:-0.025em;margin-top:20px;line-height:1.1;color:#f5efea">Damson jam</div>
+
+              <div style="display:flex;align-items:center;gap:9px;margin-top:13px;cursor:pointer">
+                <div style="width:26px;height:26px;border-radius:7px;background:#dacf00;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#2a2603;flex-shrink:0">P</div>
+                <span style="font-size:15px;font-weight:600;color:rgba(245,239,234,0.85)">Priya · Northfields</span>
+                <svg width="7" height="12" viewBox="0 0 8 14"><path d="M1 1l5.5 6L1 13" stroke="rgba(245,239,234,0.5)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </div>
+
+              <div style="font-size:15px;color:rgba(245,239,234,0.6);margin-top:14px">6 jars · 220 ml, set last September</div>
+              <div style="display:inline-flex;align-items:center;gap:8px;margin-top:13px;padding:7px 13px;border-radius:999px;background:#2a2808;border:1px solid rgba(218,207,0,0.4);color:#dacf00;font-size:14px;font-weight:700">
+                <svg width="14" height="16" viewBox="0 0 16 18"><path d="M3 1h10M3 17h10M4 1c0 5 8 5 8 8s-8 3-8 8M12 1c0 5-8 5-8 8s8 3 8 8" stroke="#dacf00" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                4 jars left
+              </div>
+
+              <div style="display:flex;gap:9px;margin-top:18px">
+                <button onClick="{{d3Open}}" style="flex:1.3;padding:14px 8px;border-radius:15px;border:none;background:#f5efea;color:#1c1b19;font-size:15.5px;font-weight:700;font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:7px"><svg width="17" height="17" viewBox="0 0 24 24"><path d="M7 7h11l-3-3M17 17H6l3 3" stroke="#1c1b19" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>Propose swap</button>
+                <div style="flex:1;padding:14px 8px;border-radius:15px;background:rgba(245,239,234,0.1);border:1px solid rgba(245,239,234,0.14);color:#f5efea;font-size:15px;font-weight:600;text-align:center;cursor:pointer">Message</div>
+                <div style="width:52px;border-radius:15px;background:rgba(245,239,234,0.1);border:1px solid rgba(245,239,234,0.14);color:#f5efea;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.7" fill="#f5efea" /><circle cx="12" cy="12" r="1.7" fill="#f5efea" /><circle cx="19" cy="12" r="1.7" fill="#f5efea" /></svg></div>
+              </div>
+
+              <div style="height:1px;background:rgba(245,239,234,0.12);margin:24px 0 0"></div>
+              <div style="font-size:13px;font-weight:600;color:rgba(245,239,234,0.45);margin:18px 0 12px">Pickup</div>
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:13px">
+                <div><div style="font-size:17px;font-weight:700;color:#f5efea">Meet halfway</div><div style="font-size:14px;color:rgba(245,239,234,0.5);margin-top:2px">Lammas Park · ~10 min each</div></div>
+                <div style="text-align:right"><div style="font-size:14px;color:rgba(245,239,234,0.5)">☾ Clear</div><div style="font-size:14px;color:rgba(245,239,234,0.5)">16°C</div></div>
+              </div>
+              <div style="position:relative;height:150px;border-radius:16px;overflow:hidden;border:1px solid rgba(245,239,234,0.1);background:#1c1a0c">
+                <div style="position:absolute;width:96px;height:64px;border-radius:9px;background:#2c2a13;top:14px;left:18px"></div>
+                <div style="position:absolute;width:74px;height:52px;border-radius:9px;background:#24220f;bottom:16px;right:24px"></div>
+                <div style="position:absolute;width:58px;height:58px;border-radius:9px;background:#2c2a13;bottom:12px;left:30px"></div>
+                <div style="position:absolute;top:0;bottom:0;left:47%;width:7px;background:#393516;opacity:0.95"></div>
+                <div style="position:absolute;left:0;right:0;top:54%;height:7px;background:#393516;opacity:0.95"></div>
+                <div style="position:absolute;top:26px;left:32px;width:18px;height:18px;border-radius:999px;background:#dacf00;border:3px solid #1c1a0c;box-shadow:0 2px 5px rgba(0,0,0,0.4)"></div>
+                <div style="position:absolute;bottom:28px;right:42px;width:18px;height:18px;border-radius:999px;background:#ff000a;border:3px solid #1c1a0c;box-shadow:0 2px 5px rgba(0,0,0,0.4)"></div>
+                <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:999px;background:#f5efea;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,0.5)"><div style="width:9px;height:9px;border-radius:999px;background:#1c1b19"></div></div>
+              </div>
+
+              <div style="height:1px;background:rgba(245,239,234,0.12);margin:24px 0 0"></div>
+              <div style="font-size:13px;font-weight:600;color:rgba(245,239,234,0.45);margin:18px 0 12px">Why this is trusted</div>
+              <div style="display:flex;flex-direction:column;gap:11px">
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>Photos taken during the boil</div>
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>1.3 km away — short stroll</div>
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>★ 5.0 · 34 completed swaps, all reviewed</div>
+              </div>
+
+              <div style="height:1px;background:rgba(245,239,234,0.12);margin:24px 0 0"></div>
+              <div style="font-size:13px;font-weight:600;color:rgba(245,239,234,0.45);margin:18px 0 10px">About</div>
+              <div style="font-size:14.5px;line-height:1.6;color:rgba(245,239,234,0.7);padding-bottom:30px">Small-batch damson jam from the tree out back — properly set, not too sweet. Swap for fresh veg, a curry, or another preserve to line the shelf.</div>
+            </div>
+          </div>
+
+          <div style="position:absolute;left:50%;transform:translateX(-50%);bottom:24px;z-index:8;display:flex;gap:4px;padding:7px;border-radius:999px;background:rgba(28,26,10,0.62);backdrop-filter:blur(16px) saturate(160%);border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 28px rgba(0,0,0,0.45)">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px;background:rgba(245,239,234,0.14)"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V19a1 1 0 001 1h10a1 1 0 001-1V9.5" stroke="#f5efea" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg><span style="font-size:10.5px;font-weight:600;color:#f5efea">Home</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" stroke="rgba(245,239,234,0.55)" stroke-width="1.7" fill="none" /><path d="M15 9l-2 4-4 2 2-4 4-2z" fill="rgba(245,239,234,0.55)" /></svg><span style="font-size:10.5px;font-weight:600;color:rgba(245,239,234,0.55)">Discover</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 6a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2H9l-4 4V6z" stroke="rgba(245,239,234,0.55)" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg><span style="font-size:10.5px;font-weight:600;color:rgba(245,239,234,0.55)">Swaps</span></div>
+          </div>
+
+          <sc-if value="{{d3Sheet}}" hint-placeholder-val="{{false}}">
+            <div style="position:absolute;inset:0;z-index:40">
+              <div onClick="{{d3Close}}" style="position:absolute;inset:0;background:rgba(0,0,0,0.55)"></div>
+              <div style="position:absolute;left:0;right:0;bottom:0;background:#16150a;border-radius:26px 26px 0 0;padding:10px 16px 30px;border-top:1px solid rgba(255,255,255,0.08)">
+                <div style="width:38px;height:5px;border-radius:999px;background:rgba(245,239,234,0.2);margin:2px auto 16px"></div>
+                <div style="font-size:20px;font-weight:800;color:#f5efea;letter-spacing:-0.01em">Offer one of yours</div>
+                <div style="font-size:14px;color:rgba(245,239,234,0.55);margin:5px 0 16px">Pick an item to offer Priya in exchange.</div>
+                <div style="display:flex;flex-direction:column;gap:9px">
+                  <sc-for list="{{d3Items}}" as="it" hint-placeholder-count="3">
+                    <div onClick="{{it.onClick}}" style="{{it.style}}">
+                      <div style="width:34px;height:34px;border-radius:9px;background:{{it.dot}};flex-shrink:0"></div>
+                      <div style="flex:1"><div style="font-size:15px;font-weight:700;color:#f5efea">{{it.name}}</div><div style="font-size:12px;color:rgba(245,239,234,0.5)">{{it.catLabel}}</div></div>
+                      <div style="{{it.radio}}"><sc-if value="{{it.sel}}" hint-placeholder-val="{{false}}"><svg width="11" height="11" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke="#2a2603" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></sc-if></div>
+                    </div>
+                  </sc-for>
+                </div>
+                <button onClick="{{d3Send}}" style="{{d3SendStyle}};margin-top:18px">Send proposal</button>
+              </div>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{d3Done}}" hint-placeholder-val="{{false}}">
+            <div style="position:absolute;inset:0;background:linear-gradient(180deg,#1d2742 0%,#0e1426 60%,#080b16 100%);z-index:50;display:flex;flex-direction:column;padding:72px 22px 30px;overflow:auto">
+              <div style="display:flex;flex-direction:column;align-items:center;text-align:center">
+                <div style="width:76px;height:76px;border-radius:999px;background:#7897d7;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(120,151,215,0.45)"><svg width="36" height="36" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+                <div style="font-size:24px;font-weight:800;margin-top:20px;color:#f5efea;letter-spacing:-0.02em">Proposal sent to Priya</div>
+                <div style="font-size:14.5px;color:rgba(245,239,234,0.6);margin-top:9px;line-height:1.5;max-width:280px">She'll get a notification. Here's a spot halfway between you to save the back-and-forth.</div>
+              </div>
+              <div style="margin-top:24px;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.04)">
+                <div style="position:relative;height:150px;background:#101728">
+                  <div style="position:absolute;width:96px;height:64px;border-radius:9px;background:#1a2540;top:14px;left:18px"></div>
+                  <div style="position:absolute;width:74px;height:52px;border-radius:9px;background:#161d33;bottom:16px;right:24px"></div>
+                  <div style="position:absolute;width:58px;height:58px;border-radius:9px;background:#1a2540;bottom:12px;left:30px"></div>
+                  <div style="position:absolute;top:0;bottom:0;left:47%;width:7px;background:#222d4a;opacity:0.95"></div>
+                  <div style="position:absolute;left:0;right:0;top:54%;height:7px;background:#222d4a;opacity:0.95"></div>
+                  <div style="position:absolute;top:26px;left:32px;width:18px;height:18px;border-radius:999px;background:#dacf00;border:3px solid #101728"></div>
+                  <div style="position:absolute;bottom:28px;right:42px;width:18px;height:18px;border-radius:999px;background:#ff000a;border:3px solid #101728"></div>
+                  <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:999px;background:#f5efea;display:flex;align-items:center;justify-content:center"><div style="width:9px;height:9px;border-radius:999px;background:#1c1b19"></div></div>
+                </div>
+                <div style="padding:14px 15px;display:flex;align-items:center;gap:11px">
+                  <div style="width:34px;height:34px;border-radius:10px;background:#f5efea;display:flex;align-items:center;justify-content:center;flex-shrink:0"><div style="width:9px;height:9px;border-radius:999px;background:#1c1b19"></div></div>
+                  <div style="flex:1"><div style="font-size:14.5px;font-weight:700;color:#f5efea">Meet halfway · Lammas Park</div><div style="font-size:12.5px;color:rgba(245,239,234,0.5)">~10 min walk from each of you</div></div>
+                </div>
+              </div>
+              <div style="display:flex;gap:10px;margin-top:18px">
+                <div style="flex:1;text-align:center;padding:14px;border-radius:14px;background:#f5efea;color:#1c1b19;font-size:15px;font-weight:700;cursor:pointer">Message Priya</div>
+                <div onClick="{{d3Reset}}" style="padding:14px 20px;text-align:center;border-radius:14px;background:rgba(245,239,234,0.1);border:1px solid rgba(245,239,234,0.14);color:#f5efea;font-size:15px;font-weight:700;cursor:pointer">Done</div>
+              </div>
+            </div>
+          </sc-if>
+
+        </div>
+      </x-import>
+    </div>
+
+    <!-- notes column -->
+    <div style="flex:none;width:300px;padding-top:46px">
+      <div style="font-size:13px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:rgba(235,235,245,0.35);margin-bottom:16px">Directed by the card</div>
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:linear-gradient(160deg,#ff000a,#9e0006);flex-shrink:0"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Card → page</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Red cooked card pulls the page into deep maroon (#630000 family), fading to black.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#3a0006;border:1px solid rgba(255,0,10,0.4);flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#ff000a;font-size:13px;font-weight:800">2</div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Spots badge</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Red on maroon — straight from your "example" swatch.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#7897d7;flex-shrink:0"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Blue carries success</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">No green in the palette, so Produce blue handles confirmations &amp; trust ticks.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#f5efea;flex-shrink:0"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Cream = primary CTA</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">On the dark page, cream replaces white for Propose swap — warmer, on-brand.</div></div></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===================== SECTION 3 : ONBOARDING ===================== -->
+  <div style="margin:64px 0 20px;max-width:820px">
+    <div style="display:flex;align-items:baseline;gap:12px">
+      <span style="font-size:13px;font-weight:800;color:#000;background:#fff;width:26px;height:26px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;line-height:1">3</span>
+      <h2 style="font-size:24px;font-weight:800;margin:0;letter-spacing:-0.02em">Sign up &amp; onboarding</h2>
+      <span style="font-size:13px;color:rgba(235,235,245,0.4)">— four steps, ending on a sample listing</span>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:44px;align-items:flex-start">
+    <div style="flex:none;width:384px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14px;font-weight:800;color:#fff">Onboarding flow</span>
+        <span style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45">Method → location → interests → an "Example only" listing. Tap Continue / Back to move.</span>
+      </div>
+      <x-import component="IOSDevice" from="./ios-frame.jsx" hint-size="384px,812px">
+        <div data-screen-label="Onboarding" style="position:relative;height:100%;display:flex;flex-direction:column;background:#f5efea;font-family:'Figtree',system-ui,sans-serif">
+
+          <div style="padding:56px 18px 6px;display:flex;align-items:center;gap:12px">
+            <sc-if value="{{oShowBack}}" hint-placeholder-val="{{false}}">
+              <div onClick="{{oBack}}" style="width:34px;height:34px;border-radius:999px;background:rgba(0,0,0,0.05);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0"><svg width="9" height="15" viewBox="0 0 9 15"><path d="M7 1L2 7.5 7 14" stroke="#1c1b19" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+            </sc-if>
+            <div style="display:flex;gap:6px;align-items:center"><div style="{{oDot0}}"></div><div style="{{oDot1}}"></div><div style="{{oDot2}}"></div><div style="{{oDot3}}"></div></div>
+          </div>
+
+          <div style="flex:1;overflow:auto;padding:18px 22px 130px">
+
+            <sc-if value="{{oStep0}}" hint-placeholder-val="{{true}}">
+              <div>
+                <div style="width:58px;height:58px;border-radius:17px;background:#ff000a;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(255,0,10,0.32)"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M7 7h11l-3-3M17 17H6l3 3" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+                <div style="font-size:30px;font-weight:800;letter-spacing:-0.03em;margin-top:22px;color:#1c1b19;line-height:1.08">Welcome to the swap</div>
+                <div style="font-size:15.5px;color:#6f6a63;line-height:1.5;margin-top:10px">Trade surplus meals, produce &amp; preserves with neighbours. No money — just good food, close by.</div>
+                <div style="display:flex;gap:9px;margin-top:28px">
+                  <div onClick="{{oMethodEmail.onClick}}" style="{{oMethodEmail.style}}">Email</div>
+                  <div onClick="{{oMethodPhone.onClick}}" style="{{oMethodPhone.style}}">Phone</div>
+                </div>
+                <input class="cream" value="{{oContact}}" onChange="{{oSetContact}}" placeholder="{{oContactPlaceholder}}" style="width:100%;box-sizing:border-box;margin-top:13px;padding:15px 16px;border-radius:14px;border:1px solid rgba(0,0,0,0.1);background:#fff;font-size:16px;font-family:inherit;color:#1c1b19;outline:none" />
+                <div style="font-size:13px;color:#a39d94;margin-top:14px;line-height:1.5">Minimal friction — one field to start. We'll ask the rest only when you need it.</div>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{oStep1}}" hint-placeholder-val="{{false}}">
+              <div>
+                <div style="font-size:28px;font-weight:800;letter-spacing:-0.03em;color:#1c1b19;line-height:1.1">Where are you?</div>
+                <div style="font-size:15px;color:#6f6a63;line-height:1.5;margin-top:9px">Required — listings are neighbours-only, so we match by your area, never your exact address.</div>
+                <div style="position:relative;height:190px;border-radius:20px;overflow:hidden;border:1px solid rgba(0,0,0,0.07);background:#e7e0d6;margin-top:22px">
+                  <div style="position:absolute;width:96px;height:64px;border-radius:9px;background:#ddd5c8;top:18px;left:22px"></div>
+                  <div style="position:absolute;width:74px;height:52px;border-radius:9px;background:#ddd5c8;bottom:20px;right:28px"></div>
+                  <div style="position:absolute;top:0;bottom:0;left:46%;width:8px;background:#d4ccbd"></div>
+                  <div style="position:absolute;left:0;right:0;top:52%;height:8px;background:#d4ccbd"></div>
+                  <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:120px;height:120px;border-radius:999px;background:rgba(255,0,10,0.1);border:1.5px solid rgba(255,0,10,0.3)"></div>
+                  <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-60%);width:24px;height:24px;border-radius:999px;background:#ff000a;border:3px solid #f5efea;box-shadow:0 3px 9px rgba(0,0,0,0.25)"></div>
+                </div>
+                <div style="margin-top:16px;display:flex;align-items:center;gap:12px;padding:15px;border-radius:16px;background:#fff;border:1px solid rgba(0,0,0,0.07)">
+                  <svg width="22" height="22" viewBox="0 0 24 24" style="flex-shrink:0"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z" stroke="#ff000a" stroke-width="1.8" fill="none" /><circle cx="12" cy="10" r="2.4" stroke="#ff000a" stroke-width="1.8" fill="none" /></svg>
+                  <div style="flex:1"><div style="font-size:16px;font-weight:700;color:#1c1b19">Greenford, W. London</div><div style="font-size:13px;color:#a39d94">Detected from your location</div></div>
+                </div>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{oStep2}}" hint-placeholder-val="{{false}}">
+              <div>
+                <div style="font-size:28px;font-weight:800;letter-spacing:-0.03em;color:#1c1b19;line-height:1.1">What are you into?</div>
+                <div style="font-size:15px;color:#6f6a63;line-height:1.5;margin-top:9px">We'll ping you when a match appears within your radius. Optional — change it anytime.</div>
+                <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:24px">
+                  <sc-for list="{{oInterests}}" as="t" hint-placeholder-count="8"><div onClick="{{t.onClick}}" style="{{t.style}}">{{t.label}}</div></sc-for>
+                </div>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{oStep3}}" hint-placeholder-val="{{false}}">
+              <div>
+                <div style="font-size:28px;font-weight:800;letter-spacing:-0.03em;color:#1c1b19;line-height:1.1">This is a listing</div>
+                <div style="font-size:15px;color:#6f6a63;line-height:1.5;margin-top:9px">A sample based on what you picked — so you know what good looks like before you post your own.</div>
+                <div style="position:relative;margin-top:22px;border-radius:20px;overflow:hidden;border:1px dashed rgba(0,0,0,0.18);background:#ece9e3">
+                  <div style="position:absolute;top:13px;left:13px;z-index:2;background:#1c1b19;color:#f5efea;font-size:11px;font-weight:700;padding:5px 11px;border-radius:999px">Example only</div>
+                  <div style="height:150px;background:repeating-linear-gradient(45deg,#e3ded6,#e3ded6 10px,#e9e4dc 10px,#e9e4dc 20px);display:flex;align-items:center;justify-content:center;filter:grayscale(1)"><span style="font-family:'Instrument Serif',serif;font-size:34px;color:#b7b0a5">{{oExample}}</span></div>
+                  <div style="padding:15px 16px 17px">
+                    <div style="font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.06);color:#8a8578;display:inline-block">Produce · 0.6 km</div>
+                    <div style="font-size:19px;font-weight:800;color:#7a756c;margin-top:10px;letter-spacing:-0.02em">{{oExample}}</div>
+                    <div style="font-size:13.5px;color:#a39d94;margin-top:3px">A nearby neighbour's listing</div>
+                    <div style="margin-top:13px;padding:12px;border-radius:12px;background:rgba(0,0,0,0.05);text-align:center;font-size:14.5px;font-weight:700;color:#b7b0a5">Propose swap</div>
+                  </div>
+                </div>
+                <div style="font-size:13.5px;color:#8a8578;margin-top:16px;line-height:1.5">Real listings show prep photos, portions and a halfway meet-up point. Ready to make yours?</div>
+              </div>
+            </sc-if>
+
+          </div>
+
+          <div style="position:absolute;left:0;right:0;bottom:0;padding:14px 18px 32px;background:linear-gradient(to top,#f5efea 72%,rgba(245,239,234,0))">
+            <button onClick="{{oNext}}" style="{{oNextBtn}}">{{oNextLabel}}</button>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <div style="flex:none;width:300px;padding-top:46px">
+      <div style="font-size:13px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:rgba(235,235,245,0.35);margin-bottom:16px">Frictionless by design</div>
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#ff000a;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:14px">1</div><div><div style="font-size:14.5px;font-weight:700;color:#fff">One field to start</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Email or phone — that's it. Dietary prefs come after the first listing, per the PRD.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#7897d7;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:14px">2</div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Location is required</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Area only, never exact address — the basis for hyperlocal trust.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#dacf00;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#2a2603;font-weight:800;font-size:14px">3</div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Sample listing</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">An "Example only" card built from a stated interest beats the blank-page problem.</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 4 : DISCOVER ===================== -->
+  <div style="margin:64px 0 20px;max-width:820px">
+    <div style="display:flex;align-items:baseline;gap:12px">
+      <span style="font-size:13px;font-weight:800;color:#000;background:#fff;width:26px;height:26px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;line-height:1">4</span>
+      <h2 style="font-size:24px;font-weight:800;margin:0;letter-spacing:-0.02em">Discover &amp; match nearby</h2>
+      <span style="font-size:13px;color:rgba(235,235,245,0.4)">— browse + interest alerts</span>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:44px;align-items:flex-start">
+    <div style="flex:none;width:384px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14px;font-weight:800;color:#fff">Discover feed</span>
+        <span style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45">Tap a category to filter. Toggle the alert for interest-based notifications.</span>
+      </div>
+      <x-import component="IOSDevice" from="./ios-frame.jsx" hint-size="384px,812px">
+        <div data-screen-label="Discover" style="position:relative;height:100%;display:flex;flex-direction:column;background:#f5efea;font-family:'Figtree',system-ui,sans-serif">
+
+          <div style="padding:54px 18px 8px">
+            <div style="display:flex;align-items:flex-end;justify-content:space-between">
+              <div><div style="font-size:12.5px;font-weight:700;color:#a39d94">Greenford · within 5 km</div><div style="font-size:30px;font-weight:800;letter-spacing:-0.03em;color:#1c1b19;line-height:1.05;margin-top:2px">Nearby</div></div>
+              <div style="width:40px;height:40px;border-radius:999px;background:linear-gradient(150deg,#fff,#e7e0d6);box-shadow:0 1px 3px rgba(0,0,0,0.12)"></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;margin-top:14px;padding:12px 15px;border-radius:14px;background:#fff;border:1px solid rgba(0,0,0,0.07)">
+              <svg width="18" height="18" viewBox="0 0 24 24" style="flex-shrink:0"><circle cx="11" cy="11" r="7" stroke="#a39d94" stroke-width="1.8" fill="none" /><path d="M16.5 16.5L21 21" stroke="#a39d94" stroke-width="1.8" stroke-linecap="round" /></svg>
+              <span style="font-size:15px;color:#a39d94">Search meals, produce, preserves</span>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:9px;padding:6px 18px 10px;overflow:auto">
+            <sc-for list="{{dvFilters}}" as="f" hint-placeholder-count="4"><div onClick="{{f.onClick}}" style="{{f.style}}">{{f.label}}</div></sc-for>
+          </div>
+
+          <div style="flex:1;overflow:auto;padding:4px 18px 110px">
+            <div style="display:flex;align-items:center;gap:12px;padding:14px 15px;border-radius:16px;background:#1c1b19;margin-bottom:16px">
+              <svg width="20" height="20" viewBox="0 0 24 24" style="flex-shrink:0"><path d="M12 3a6 6 0 00-6 6c0 4-2 5-2 5h16s-2-1-2-5a6 6 0 00-6-6zM10 20a2 2 0 004 0" stroke="#dacf00" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <div style="flex:1"><div style="font-size:14.5px;font-weight:700;color:#f5efea">Alert me about basil &amp; mint</div><div style="font-size:12.5px;color:rgba(245,239,234,0.55)">When a match appears within 5 km</div></div>
+              <div onClick="{{dvToggleClick}}" style="{{dvToggle}}"><div style="width:22px;height:22px;border-radius:999px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,0.3)"></div></div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:12px">
+              <sc-for list="{{dvCards}}" as="c" hint-placeholder-count="6">
+                <div style="display:flex;align-items:center;gap:14px;padding:13px;border-radius:18px;background:#fff;border:1px solid rgba(0,0,0,0.06);box-shadow:0 1px 2px rgba(0,0,0,0.03);cursor:pointer">
+                  <div style="{{c.thumb}}"><span style="{{c.initialStyle}}">{{c.initial}}</span></div>
+                  <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px">
+                    <div style="{{c.chip}}">{{c.catLabel}}</div>
+                    <div style="font-size:16.5px;font-weight:800;color:#1c1b19;letter-spacing:-0.02em;line-height:1.15">{{c.name}}</div>
+                    <div style="font-size:13px;color:#8a8578">{{c.qty}} · {{c.meta}}</div>
+                  </div>
+                  <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex-shrink:0">
+                    <span style="font-size:13px;font-weight:700;color:#1c1b19">{{c.dist}}</span>
+                    <svg width="8" height="14" viewBox="0 0 8 14"><path d="M1 1l5.5 6L1 13" stroke="#c4bdb1" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  </div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+
+          <div style="position:absolute;left:50%;transform:translateX(-50%);bottom:24px;z-index:8;display:flex;gap:4px;padding:7px;border-radius:999px;background:rgba(255,255,255,0.82);backdrop-filter:blur(16px) saturate(160%);border:1px solid rgba(0,0,0,0.06);box-shadow:0 8px 28px rgba(0,0,0,0.12)">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V19a1 1 0 001 1h10a1 1 0 001-1V9.5" stroke="#8a8578" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg><span style="font-size:10.5px;font-weight:600;color:#8a8578">Home</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px;background:rgba(0,0,0,0.06)"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" stroke="#1c1b19" stroke-width="1.7" fill="none" /><path d="M15 9l-2 4-4 2 2-4 4-2z" fill="#1c1b19" /></svg><span style="font-size:10.5px;font-weight:600;color:#1c1b19">Discover</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 6a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2H9l-4 4V6z" stroke="#8a8578" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg><span style="font-size:10.5px;font-weight:600;color:#8a8578">Swaps</span></div>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <div style="flex:none;width:300px;padding-top:46px">
+      <div style="font-size:13px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:rgba(235,235,245,0.35);margin-bottom:16px">Location + interest</div>
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#1c1b19;flex-shrink:0;display:flex;align-items:center;justify-content:center"><div style="width:9px;height:9px;border-radius:999px;background:#dacf00"></div></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Match = area + interest</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">The dark alert card sets a standing notification for what you're looking for.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:16px;height:16px;border-radius:5px;background:#ff000a;flex-shrink:0;margin:0 4px 0 8px"></div><div style="width:16px;height:16px;border-radius:5px;background:#7897d7;flex-shrink:0;margin:0 4px 0 -8px"></div><div style="width:16px;height:16px;border-radius:5px;background:#dacf00;flex-shrink:0;margin:0 8px 0 -8px"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Category at a glance</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Each card's thumbnail + chip carries its category colour. Filter narrows instantly.</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 5 : MESSAGING ===================== -->
+  <div style="margin:64px 0 20px;max-width:820px">
+    <div style="display:flex;align-items:baseline;gap:12px">
+      <span style="font-size:13px;font-weight:800;color:#000;background:#fff;width:26px;height:26px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;line-height:1">5</span>
+      <h2 style="font-size:24px;font-weight:800;margin:0;letter-spacing:-0.02em">Message &amp; coordinate</h2>
+      <span style="font-size:13px;color:rgba(235,235,245,0.4)">— pinned midpoint, live thread</span>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:44px;align-items:flex-start">
+    <div style="flex:none;width:384px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14px;font-weight:800;color:#fff">Chat with Maya</span>
+        <span style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45">Tap a quick reply or type — messages append live. Halfway spot pinned up top.</span>
+      </div>
+      <x-import component="IOSDevice" from="./ios-frame.jsx" hint-size="384px,812px">
+        <div data-screen-label="Messaging" style="position:relative;height:100%;display:flex;flex-direction:column;background:#efe9e3;font-family:'Figtree',system-ui,sans-serif">
+
+          <div style="padding:54px 16px 12px;display:flex;align-items:center;gap:11px;background:#f5efea;border-bottom:1px solid rgba(0,0,0,0.06);z-index:2">
+            <div style="width:32px;height:32px;border-radius:999px;background:rgba(0,0,0,0.05);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0"><svg width="9" height="15" viewBox="0 0 9 15"><path d="M7 1L2 7.5 7 14" stroke="#1c1b19" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+            <div style="width:38px;height:38px;border-radius:999px;background:#ff000a;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800;color:#fff;flex-shrink:0">M</div>
+            <div style="flex:1"><div style="font-size:16px;font-weight:800;color:#1c1b19;letter-spacing:-0.01em">Maya</div><div style="font-size:12.5px;color:#a39d94">Thai green curry · 0.4 km</div></div>
+          </div>
+
+          <div style="flex:1;overflow:auto;padding:14px 16px 6px;display:flex;flex-direction:column;gap:10px">
+            <div style="border-radius:16px;overflow:hidden;border:1px solid rgba(0,0,0,0.07);background:#fff;box-shadow:0 1px 2px rgba(0,0,0,0.03)">
+              <div style="position:relative;height:96px;background:#e7e0d6">
+                <div style="position:absolute;width:60px;height:40px;border-radius:7px;background:#ddd5c8;top:12px;left:16px"></div>
+                <div style="position:absolute;top:0;bottom:0;left:46%;width:7px;background:#d4ccbd"></div>
+                <div style="position:absolute;left:0;right:0;top:54%;height:7px;background:#d4ccbd"></div>
+                <div style="position:absolute;top:22px;left:26px;width:14px;height:14px;border-radius:999px;background:#ff000a;border:2.5px solid #fff"></div>
+                <div style="position:absolute;bottom:20px;right:34px;width:14px;height:14px;border-radius:999px;background:#7897d7;border:2.5px solid #fff"></div>
+                <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:999px;background:#1c1b19;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 8px rgba(0,0,0,0.3)"><div style="width:8px;height:8px;border-radius:999px;background:#dacf00"></div></div>
+              </div>
+              <div style="padding:12px 14px;display:flex;align-items:center;gap:11px">
+                <div style="flex:1"><div style="font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#ff000a">Suggested midpoint</div><div style="font-size:14.5px;font-weight:700;color:#1c1b19;margin-top:2px">Elm Street Park · ~7 min each</div></div>
+                <div style="padding:9px 14px;border-radius:999px;background:#1c1b19;color:#f5efea;font-size:13px;font-weight:700;cursor:pointer">Set</div>
+              </div>
+            </div>
+
+            <sc-for list="{{chMsgs}}" as="m" hint-placeholder-count="3">
+              <div style="{{m.row}}"><div style="{{m.style}}">{{m.text}}</div></div>
+            </sc-for>
+          </div>
+
+          <div style="padding:8px 14px 0;display:flex;gap:8px;overflow:auto">
+            <sc-for list="{{chQuick}}" as="q" hint-placeholder-count="3"><div onClick="{{q.onClick}}" style="{{q.style}}">{{q.label}}</div></sc-for>
+          </div>
+
+          <div style="padding:10px 14px 30px;display:flex;align-items:center;gap:9px;background:#f5efea">
+            <input class="cream" value="{{chDraft}}" onChange="{{chSetDraft}}" placeholder="Message" style="flex:1;box-sizing:border-box;padding:12px 16px;border-radius:999px;border:1px solid rgba(0,0,0,0.1);background:#fff;font-size:15.5px;font-family:inherit;color:#1c1b19;outline:none" />
+            <div onClick="{{chSend}}" style="width:44px;height:44px;border-radius:999px;background:#ff000a;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 12l16-7-7 16-2-6-7-3z" fill="#fff" /></svg></div>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <div style="flex:none;width:300px;padding-top:46px">
+      <div style="font-size:13px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:rgba(235,235,245,0.35);margin-bottom:16px">Less back-and-forth</div>
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#1c1b19;flex-shrink:0;display:flex;align-items:center;justify-content:center"><div style="width:9px;height:9px;border-radius:999px;background:#dacf00"></div></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Midpoint pinned</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">The auto-suggested halfway spot sits at the top of the thread — the differentiator, surfaced.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#ff000a;flex-shrink:0"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Quick replies</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Tappable canned lines keep coordination to a few taps; free text still works.</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 6 : REVIEW ===================== -->
+  <div style="margin:64px 0 20px;max-width:820px">
+    <div style="display:flex;align-items:baseline;gap:12px">
+      <span style="font-size:13px;font-weight:800;color:#000;background:#fff;width:26px;height:26px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;line-height:1">6</span>
+      <h2 style="font-size:24px;font-weight:800;margin:0;letter-spacing:-0.02em">Leave a review</h2>
+      <span style="font-size:13px;color:rgba(235,235,245,0.4)">— after the swap completes</span>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:44px;align-items:flex-start">
+    <div style="flex:none;width:384px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14px;font-weight:800;color:#fff">Post-swap review</span>
+        <span style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45">Tap stars, add tags, submit. Builds the trust score shown on listings.</span>
+      </div>
+      <x-import component="IOSDevice" from="./ios-frame.jsx" hint-size="384px,812px">
+        <div data-screen-label="Review" style="position:relative;height:100%;display:flex;flex-direction:column;background:#f5efea;font-family:'Figtree',system-ui,sans-serif">
+
+          <div style="flex:1;overflow:auto;padding:64px 22px 120px">
+            <div style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:16px;background:#fff;border:1px solid rgba(0,0,0,0.07)">
+              <div style="width:42px;height:42px;border-radius:999px;background:#ff000a;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:800;color:#fff;flex-shrink:0">M</div>
+              <div style="flex:1"><div style="font-size:13px;color:#a39d94">Swap completed with</div><div style="font-size:16.5px;font-weight:800;color:#1c1b19;letter-spacing:-0.01em">Maya · Greenford</div></div>
+            </div>
+
+            <div style="display:flex;align-items:center;gap:9px;margin:18px 2px;font-size:14px;font-weight:600;color:#6f6a63">
+              <span style="padding:5px 11px;border-radius:999px;background:#ff000a18;color:#ff000a">Thai green curry</span>
+              <svg width="20" height="14" viewBox="0 0 24 16"><path d="M7 4h13l-3-3M17 12H4l3 3" stroke="#8a8578" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <span style="padding:5px 11px;border-radius:999px;background:rgba(0,0,0,0.06);color:#6f6a63">Sourdough loaf</span>
+            </div>
+
+            <div style="font-size:24px;font-weight:800;letter-spacing:-0.02em;color:#1c1b19;margin-top:20px">How was it?</div>
+            <div style="display:flex;gap:8px;margin-top:14px">
+              <sc-for list="{{rvStars}}" as="s" hint-placeholder-count="5">
+                <div onClick="{{s.onClick}}" style="cursor:pointer"><svg width="42" height="42" viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.9 6.5 0.9-4.7 4.6 1.1 6.5L12 21.4 6.2 20.4l1.1-6.5L2.6 9.3l6.5-0.9z" fill="{{s.fill}}" /></svg></div>
+              </sc-for>
+            </div>
+            <div style="font-size:15px;font-weight:700;color:#ff000a;margin-top:10px;height:20px">{{rvWord}}</div>
+
+            <div style="font-size:13px;font-weight:600;color:#8a8578;margin:24px 2px 12px">What stood out?</div>
+            <div style="display:flex;flex-wrap:wrap;gap:9px">
+              <sc-for list="{{rvTagChips}}" as="t" hint-placeholder-count="5"><div onClick="{{t.onClick}}" style="{{t.style}}">{{t.label}}</div></sc-for>
+            </div>
+
+            <div style="margin-top:22px;padding:15px;border-radius:16px;background:#fff;border:1px solid rgba(0,0,0,0.07);font-size:15px;color:#a39d94">Add a note for Maya (optional)…</div>
+          </div>
+
+          <div style="position:absolute;left:0;right:0;bottom:0;padding:14px 18px 32px;background:linear-gradient(to top,#f5efea 72%,rgba(245,239,234,0))">
+            <button onClick="{{rvSubmit}}" style="{{rvSubmitStyle}}">Submit review</button>
+          </div>
+
+          <sc-if value="{{rvSubmitted}}" hint-placeholder-val="{{false}}">
+            <div style="position:absolute;inset:0;background:#f5efea;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 30px">
+              <div style="width:76px;height:76px;border-radius:999px;background:#7897d7;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(120,151,215,0.4)"><svg width="36" height="36" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+              <div style="font-size:24px;font-weight:800;margin-top:22px;color:#1c1b19;letter-spacing:-0.02em">Thanks for the review</div>
+              <div style="font-size:14.5px;color:#6f6a63;margin-top:9px;line-height:1.5;max-width:270px">Your rating helps the next neighbour swap with confidence. Maya can now review you too.</div>
+              <div onClick="{{rvReset}}" style="margin-top:28px;padding:13px 24px;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,0.1);font-size:15px;font-weight:700;color:#1c1b19;cursor:pointer">Back to swaps</div>
+            </div>
+          </sc-if>
+        </div>
+      </x-import>
+    </div>
+
+    <div style="flex:none;width:300px;padding-top:46px">
+      <div style="font-size:13px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:rgba(235,235,245,0.35);margin-bottom:16px">Trust, closed loop</div>
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#dacf00;flex-shrink:0;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.9 6.5 0.9-4.7 4.6 1.1 6.5L12 21.4 6.2 20.4l1.1-6.5L2.6 9.3l6.5-0.9z" fill="#2a2603" /></svg></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Feeds the listing badge</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">The "★ 4.9 · 23 swaps" line on detail pages is the sum of these reviews.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#7897d7;flex-shrink:0"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Both sides review</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Mutual, post-completion — one of the three trust pillars from the PRD.</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 7 : PROFILE ===================== -->
+  <div style="margin:64px 0 20px;max-width:820px">
+    <div style="display:flex;align-items:baseline;gap:12px">
+      <span style="font-size:13px;font-weight:800;color:#000;background:#fff;width:26px;height:26px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;line-height:1">7</span>
+      <h2 style="font-size:24px;font-weight:800;margin:0;letter-spacing:-0.02em">Profile</h2>
+      <span style="font-size:13px;color:rgba(235,235,245,0.4)">— listings &amp; reviews history</span>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:44px;align-items:flex-start">
+    <div style="flex:none;width:384px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14px;font-weight:800;color:#fff">User profile</span>
+        <span style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45">General area only, interests, and history. Tap the tabs to switch.</span>
+      </div>
+      <x-import component="IOSDevice" from="./ios-frame.jsx" hint-size="384px,812px">
+        <div data-screen-label="Profile" style="position:relative;height:100%;display:flex;flex-direction:column;background:#f5efea;font-family:'Figtree',system-ui,sans-serif">
+
+          <div style="flex:1;overflow:auto;padding:60px 0 110px">
+            <div style="padding:0 22px;display:flex;flex-direction:column;align-items:center;text-align:center">
+              <div style="width:84px;height:84px;border-radius:999px;background:linear-gradient(150deg,#ff000a,#9e0006);display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800;color:#fff;box-shadow:0 10px 28px rgba(255,0,10,0.3)">A</div>
+              <div style="font-size:24px;font-weight:800;letter-spacing:-0.02em;color:#1c1b19;margin-top:14px">Alex Rivera</div>
+              <div style="display:flex;align-items:center;gap:7px;margin-top:4px;font-size:14px;color:#6f6a63"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z" stroke="#8a8578" stroke-width="1.8" fill="none" /><circle cx="12" cy="10" r="2.4" stroke="#8a8578" stroke-width="1.8" fill="none" /></svg>Greenford · joined June</div>
+            </div>
+
+            <div style="margin:20px 22px 0;display:flex;border-radius:18px;background:#fff;border:1px solid rgba(0,0,0,0.07);overflow:hidden">
+              <div style="flex:1;text-align:center;padding:15px 6px"><div style="font-size:22px;font-weight:800;color:#1c1b19">23</div><div style="font-size:12px;color:#a39d94;margin-top:2px">Swaps</div></div>
+              <div style="width:1px;background:rgba(0,0,0,0.07)"></div>
+              <div style="flex:1;text-align:center;padding:15px 6px"><div style="font-size:22px;font-weight:800;color:#1c1b19">3</div><div style="font-size:12px;color:#a39d94;margin-top:2px">Listings</div></div>
+              <div style="width:1px;background:rgba(0,0,0,0.07)"></div>
+              <div style="flex:1;text-align:center;padding:15px 6px"><div style="font-size:22px;font-weight:800;color:#1c1b19;display:flex;align-items:center;justify-content:center;gap:4px">4.9<svg width="15" height="15" viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.9 6.5 0.9-4.7 4.6 1.1 6.5L12 21.4 6.2 20.4l1.1-6.5L2.6 9.3l6.5-0.9z" fill="#dacf00" /></svg></div><div style="font-size:12px;color:#a39d94;margin-top:2px">Rating</div></div>
+            </div>
+
+            <div style="padding:0 22px;margin-top:18px">
+              <div style="font-size:13px;font-weight:600;color:#8a8578;margin-bottom:10px">Interests &amp; dietary</div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px">
+                <div style="padding:8px 13px;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,0.1);font-size:13px;font-weight:600;color:#6f6a63">Chillies</div>
+                <div style="padding:8px 13px;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,0.1);font-size:13px;font-weight:600;color:#6f6a63">Fresh herbs</div>
+                <div style="padding:8px 13px;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,0.1);font-size:13px;font-weight:600;color:#6f6a63">Sourdough</div>
+                <div style="padding:8px 13px;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,0.1);font-size:13px;font-weight:600;color:#6f6a63">Vegetarian</div>
+              </div>
+            </div>
+
+            <div style="display:flex;margin:24px 22px 0;border-bottom:1px solid rgba(0,0,0,0.08)">
+              <div onClick="{{pfTabListings.onClick}}" style="{{pfTabListings.style}}">Listings</div>
+              <div onClick="{{pfTabReviews.onClick}}" style="{{pfTabReviews.style}}">Reviews</div>
+            </div>
+
+            <sc-if value="{{pfShowListings}}" hint-placeholder-val="{{true}}">
+              <div style="padding:16px 22px 0;display:flex;flex-direction:column;gap:11px">
+                <sc-for list="{{pfListings}}" as="l" hint-placeholder-count="3">
+                  <div style="display:flex;align-items:center;gap:13px;padding:11px;border-radius:15px;background:#fff;border:1px solid rgba(0,0,0,0.06)">
+                    <image-slot id="{{l.slotId}}" readonly="true" shape="rounded" radius="13" fit="cover" style="width:52px;height:52px;flex-shrink:0;display:block;background:{{l.thumbBg}}"></image-slot>
+                    <div style="flex:1"><div style="font-size:15.5px;font-weight:700;color:#1c1b19">{{l.name}}</div><div style="font-size:12.5px;color:#a39d94;margin-top:1px">{{l.catLabel}} · {{l.meta}}</div></div>
+                    <svg width="8" height="14" viewBox="0 0 8 14"><path d="M1 1l5.5 6L1 13" stroke="#c4bdb1" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{pfShowReviews}}" hint-placeholder-val="{{false}}">
+              <div style="padding:16px 22px 0;display:flex;flex-direction:column;gap:11px">
+                <sc-for list="{{pfReviews}}" as="r" hint-placeholder-count="3">
+                  <div style="padding:14px;border-radius:15px;background:#fff;border:1px solid rgba(0,0,0,0.06)">
+                    <div style="display:flex;align-items:center;gap:10px">
+                      <div style="width:30px;height:30px;border-radius:999px;background:#e7e0d6;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#6f6a63;flex-shrink:0">{{r.initial}}</div>
+                      <div style="flex:1"><div style="font-size:14px;font-weight:700;color:#1c1b19">{{r.who}} · {{r.area}}</div></div>
+                      <div style="display:flex;gap:1px"><sc-for list="{{r.stars}}" as="st" hint-placeholder-count="5"><svg width="13" height="13" viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.9 6.5 0.9-4.7 4.6 1.1 6.5L12 21.4 6.2 20.4l1.1-6.5L2.6 9.3l6.5-0.9z" fill="{{st.fill}}" /></svg></sc-for></div>
+                    </div>
+                    <div style="font-size:14px;color:#6f6a63;line-height:1.5;margin-top:9px">{{r.text}}</div>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-if>
+          </div>
+
+          <div style="position:absolute;left:50%;transform:translateX(-50%);bottom:24px;z-index:8;display:flex;gap:4px;padding:7px;border-radius:999px;background:rgba(255,255,255,0.82);backdrop-filter:blur(16px) saturate(160%);border:1px solid rgba(0,0,0,0.06);box-shadow:0 8px 28px rgba(0,0,0,0.12)">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V19a1 1 0 001 1h10a1 1 0 001-1V9.5" stroke="#8a8578" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg><span style="font-size:10.5px;font-weight:600;color:#8a8578">Home</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" stroke="#8a8578" stroke-width="1.7" fill="none" /><path d="M15 9l-2 4-4 2 2-4 4-2z" fill="#8a8578" /></svg><span style="font-size:10.5px;font-weight:600;color:#8a8578">Discover</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 18px;border-radius:999px;background:rgba(0,0,0,0.06)"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" stroke="#1c1b19" stroke-width="1.7" fill="none" /><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6" stroke="#1c1b19" stroke-width="1.7" fill="none" stroke-linecap="round" /></svg><span style="font-size:10.5px;font-weight:600;color:#1c1b19">Profile</span></div>
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <div style="flex:none;width:300px;padding-top:46px">
+      <div style="font-size:13px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:rgba(235,235,245,0.35);margin-bottom:16px">General area, not address</div>
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#ff000a;flex-shrink:0"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">History at a glance</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Listings and reviews tabs give newcomers the context to swap with confidence.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#f5efea;flex-shrink:0"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Privacy by default</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Only the general area shows — never the exact address, per the PRD profile spec.</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 8 : PREP PHOTO GALLERIES ===================== -->
+  <div style="margin:64px 0 20px;max-width:820px">
+    <div style="display:flex;align-items:baseline;gap:12px">
+      <span style="font-size:13px;font-weight:800;color:#000;background:#fff;width:26px;height:26px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;line-height:1">8</span>
+      <h2 style="font-size:24px;font-weight:800;margin:0;letter-spacing:-0.02em">Many prep photos</h2>
+      <span style="font-size:13px;color:rgba(235,235,245,0.4)">— cards + detail when a cook uploads a whole gallery</span>
+    </div>
+    <p style="font-size:14.5px;line-height:1.6;color:rgba(235,235,245,0.55);margin:12px 0 0;max-width:680px">Every slot below is a real drop target — <b style="color:#fff">drag your own photos in</b> (or click to browse) and they stick. This is how a listing looks once a neighbour has documented the whole cook: a cover shot on the card, a full prep gallery on the detail page.</p>
+  </div>
+
+  <div style="display:flex;gap:44px;align-items:flex-start">
+
+    <!-- ---------- PHONE 8a : Feed cards carrying photo galleries ---------- -->
+    <div style="flex:none;width:384px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14px;font-weight:800;color:#fff">Feed cards · with photos</span>
+        <span style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45">A featured card shows a cover plus a 3-shot strip; compact cards carry a count.</span>
+      </div>
+      <x-import component="IOSDevice" from="./ios-frame.jsx" hint-size="384px,812px">
+        <div data-screen-label="Feed · photos" style="position:relative;height:100%;display:flex;flex-direction:column;background:#f5efea;font-family:'Figtree',system-ui,sans-serif">
+
+          <div style="padding:54px 18px 10px">
+            <div style="font-size:12.5px;font-weight:700;color:#a39d94">Greenford · within 5 km</div>
+            <div style="font-size:30px;font-weight:800;letter-spacing:-0.03em;color:#1c1b19;line-height:1.05;margin-top:2px">Fresh today</div>
+          </div>
+
+          <div style="flex:1;overflow:auto;padding:6px 18px 40px;display:flex;flex-direction:column;gap:16px">
+
+            <!-- featured card with cover + strip -->
+            <div style="border-radius:20px;overflow:hidden;background:#fff;border:1px solid rgba(0,0,0,0.06);box-shadow:0 2px 8px rgba(0,0,0,0.05)">
+              <div style="position:relative;height:188px">
+                <image-slot id="listing-cover" readonly="true" shape="rect" fit="cover" style="width:100%;height:100%;display:block;background:linear-gradient(160deg,#ff000a 0%,#9e0006 100%)"></image-slot>
+                <div style="position:absolute;top:12px;left:12px;background:#ff000a;color:#fff;font-size:11px;font-weight:700;padding:5px 11px;border-radius:999px">Cooked meal</div>
+                <div style="position:absolute;top:12px;right:12px;background:rgba(0,0,0,0.45);backdrop-filter:blur(6px);color:#fff;font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:999px;display:flex;align-items:center;gap:5px">
+                  <svg width="13" height="13" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3" stroke="#fff" stroke-width="1.8" fill="none" /><circle cx="12" cy="13" r="3.2" stroke="#fff" stroke-width="1.8" fill="none" /><path d="M17 4.5v5M14.5 7h5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" /></svg>6
+                </div>
+              </div>
+              <div style="padding:13px 14px 15px">
+                <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px">
+                  <div><div style="font-size:17px;font-weight:800;color:#1c1b19;letter-spacing:-0.02em">Thai green curry</div><div style="font-size:13px;color:#8a8578;margin-top:2px">3 portions · Maya · Greenford</div></div>
+                  <span style="font-size:13px;font-weight:700;color:#1c1b19;white-space:nowrap;padding-top:2px">0.4 km</span>
+                </div>
+                <div style="display:flex;gap:7px;margin-top:12px">
+                  <image-slot id="feed-cooked-1" readonly="true" shape="rounded" radius="10" fit="cover" style="flex:1;height:62px;display:block;background:linear-gradient(150deg,rgba(255,0,10,0.4),rgba(158,0,6,0.45))"></image-slot>
+                  <image-slot id="feed-cooked-2" readonly="true" shape="rounded" radius="10" fit="cover" style="flex:1;height:62px;display:block;background:linear-gradient(150deg,rgba(255,0,10,0.4),rgba(158,0,6,0.45))"></image-slot>
+                  <div style="position:relative;flex:1">
+                    <image-slot id="feed-cooked-3" readonly="true" shape="rounded" radius="10" fit="cover" style="width:100%;height:62px;display:block;background:linear-gradient(150deg,rgba(255,0,10,0.4),rgba(158,0,6,0.45))"></image-slot>
+                    <div style="position:absolute;inset:0;border-radius:10px;background:rgba(28,27,25,0.55);display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;font-weight:800;pointer-events:none">+3</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- compact card · produce -->
+            <div style="display:flex;align-items:center;gap:14px;padding:13px;border-radius:18px;background:#fff;border:1px solid rgba(0,0,0,0.06);box-shadow:0 1px 2px rgba(0,0,0,0.03)">
+              <div style="position:relative;flex-shrink:0">
+                <image-slot id="feed-produce" readonly="true" shape="rounded" radius="14" fit="cover" style="width:84px;height:84px;display:block;background:linear-gradient(150deg,#7897d7,#3f5da3)"></image-slot>
+                <div style="position:absolute;bottom:5px;right:5px;background:rgba(0,0,0,0.5);backdrop-filter:blur(4px);color:#fff;font-size:10.5px;font-weight:700;padding:3px 7px;border-radius:999px;display:flex;align-items:center;gap:4px"><svg width="11" height="11" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3" stroke="#fff" stroke-width="2" fill="none" /><circle cx="12" cy="13" r="3" stroke="#fff" stroke-width="2" fill="none" /></svg>5</div>
+              </div>
+              <div style="flex:1;min-width:0">
+                <div style="font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:#7897d71f;color:#4f6fb0;display:inline-block">Produce</div>
+                <div style="font-size:16.5px;font-weight:800;color:#1c1b19;letter-spacing:-0.02em;margin-top:6px">Garden basil &amp; mint</div>
+                <div style="font-size:13px;color:#8a8578;margin-top:2px">4 bunches · Dev · Hanwell</div>
+              </div>
+              <span style="font-size:13px;font-weight:700;color:#1c1b19;flex-shrink:0">0.9 km</span>
+            </div>
+
+            <!-- compact card · preserve -->
+            <div style="display:flex;align-items:center;gap:14px;padding:13px;border-radius:18px;background:#fff;border:1px solid rgba(0,0,0,0.06);box-shadow:0 1px 2px rgba(0,0,0,0.03)">
+              <div style="position:relative;flex-shrink:0">
+                <image-slot id="feed-preserve" readonly="true" shape="rounded" radius="14" fit="cover" style="width:84px;height:84px;display:block;background:linear-gradient(150deg,#dacf00,#a99e08)"></image-slot>
+                <div style="position:absolute;bottom:5px;right:5px;background:rgba(0,0,0,0.5);backdrop-filter:blur(4px);color:#fff;font-size:10.5px;font-weight:700;padding:3px 7px;border-radius:999px;display:flex;align-items:center;gap:4px"><svg width="11" height="11" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3" stroke="#fff" stroke-width="2" fill="none" /><circle cx="12" cy="13" r="3" stroke="#fff" stroke-width="2" fill="none" /></svg>4</div>
+              </div>
+              <div style="flex:1;min-width:0">
+                <div style="font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:#dacf001f;color:#8a7f00;display:inline-block">Preserve</div>
+                <div style="font-size:16.5px;font-weight:800;color:#1c1b19;letter-spacing:-0.02em;margin-top:6px">Damson jam</div>
+                <div style="font-size:13px;color:#8a8578;margin-top:2px">6 jars · Priya · Northfields</div>
+              </div>
+              <span style="font-size:13px;font-weight:700;color:#1c1b19;flex-shrink:0">1.3 km</span>
+            </div>
+
+          </div>
+        </div>
+      </x-import>
+    </div>
+
+    <!-- ---------- PHONE 8b : Detail page with full prep gallery ---------- -->
+    <div style="flex:none;width:384px;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14px;font-weight:800;color:#fff">Listing detail · prep gallery</span>
+        <span style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45">Big cover + a scrollable strip of every prep shot. Drop your own into any slot.</span>
+      </div>
+      <x-import component="IOSDevice" from="./ios-frame.jsx" dark="true" hint-size="384px,812px">
+        <div data-screen-label="Listing · gallery" style="position:relative;height:100%;display:flex;flex-direction:column;background:linear-gradient(180deg,#5c0a10 0%,#2e0207 40%,#140003 100%);font-family:'Figtree',system-ui,sans-serif;overflow:hidden">
+
+          <div style="flex:1;overflow:auto">
+            <div style="padding:56px 16px 10px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10">
+              <div style="width:42px;height:42px;border-radius:999px;background:rgba(92,10,16,0.55);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="11" height="18" viewBox="0 0 11 18"><path d="M9 1L2 9l7 8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+              <div style="width:42px;height:42px;border-radius:999px;background:rgba(92,10,16,0.55);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="17" height="17" viewBox="0 0 24 24"><path d="M12 15V4M12 4L8 8M12 4l4 4M5 13v5a2 2 0 002 2h10a2 2 0 002-2v-5" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+            </div>
+
+            <div style="padding:4px 16px 0">
+              <div style="position:relative;height:300px;border-radius:22px;overflow:hidden">
+                <image-slot id="listing-cover" readonly="true" shape="rect" fit="cover" style="width:100%;height:100%;display:block;background:linear-gradient(160deg,#ff000a 0%,#9e0006 100%)"></image-slot>
+                <div style="position:absolute;top:14px;left:14px;background:#ff000a;color:#fff;font-size:11.5px;font-weight:700;padding:6px 12px;border-radius:999px;pointer-events:none">Cooked meal</div>
+                <div style="position:absolute;top:14px;right:14px;background:rgba(0,0,0,0.4);backdrop-filter:blur(6px);color:#fff;font-size:11.5px;font-weight:700;padding:6px 11px;border-radius:999px;display:flex;align-items:center;gap:6px;pointer-events:none"><div style="width:7px;height:7px;border-radius:999px;background:#dacf00"></div>0.4 km</div>
+                <div style="position:absolute;bottom:14px;right:14px;background:rgba(0,0,0,0.5);backdrop-filter:blur(6px);color:#fff;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px;pointer-events:none"><svg width="14" height="14" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3" stroke="#fff" stroke-width="1.8" fill="none" /><circle cx="12" cy="13" r="3.2" stroke="#fff" stroke-width="1.8" fill="none" /><path d="M17 4.5v5M14.5 7h5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" /></svg>6 photos</div>
+              </div>
+
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:18px">
+                <div style="font-size:13px;font-weight:600;color:rgba(245,239,234,0.55)">Prep photos · taken while cooking</div>
+                <div style="font-size:12.5px;font-weight:600;color:rgba(245,239,234,0.4)" data-comment-anchor="1d2bc3180d-div">6 shots</div>
+              </div>
+              <div style="display:flex;gap:9px;margin-top:11px;overflow:auto;padding-bottom:4px">
+                <image-slot id="meal-1" shape="rounded" radius="13" fit="cover" placeholder="ingredients" readonly="true" style="width:78px;height:78px;flex-shrink:0;display:block;background:linear-gradient(150deg,rgba(255,0,10,0.45),rgba(158,0,6,0.5))"></image-slot>
+                <image-slot id="meal-2" shape="rounded" radius="13" fit="cover" placeholder="the pot" readonly="true" style="width:78px;height:78px;flex-shrink:0;display:block;background:linear-gradient(150deg,rgba(255,0,10,0.45),rgba(158,0,6,0.5))"></image-slot>
+                <image-slot id="meal-3" shape="rounded" radius="13" fit="cover" placeholder="simmering" readonly="true" style="width:78px;height:78px;flex-shrink:0;display:block;background:linear-gradient(150deg,rgba(255,0,10,0.45),rgba(158,0,6,0.5))"></image-slot>
+                <image-slot id="meal-4" shape="rounded" radius="13" fit="cover" placeholder="plated" readonly="true" style="width:78px;height:78px;flex-shrink:0;display:block;background:linear-gradient(150deg,rgba(255,0,10,0.45),rgba(158,0,6,0.5))"></image-slot>
+                <image-slot id="meal-5" shape="rounded" radius="13" fit="cover" placeholder="close-up" readonly="true" style="width:78px;height:78px;flex-shrink:0;display:block;background:linear-gradient(150deg,rgba(255,0,10,0.45),rgba(158,0,6,0.5))"></image-slot>
+              </div>
+
+              <div style="font-size:28px;font-weight:800;letter-spacing:-0.025em;margin-top:22px;line-height:1.1;color:#f5efea">Thai green curry</div>
+
+              <div style="display:flex;align-items:center;gap:9px;margin-top:13px;cursor:pointer">
+                <div style="width:26px;height:26px;border-radius:7px;background:#ff000a;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff;flex-shrink:0">M</div>
+                <span style="font-size:15px;font-weight:600;color:rgba(245,239,234,0.85)">Maya · Greenford</span>
+                <svg width="7" height="12" viewBox="0 0 8 14"><path d="M1 1l5.5 6L1 13" stroke="rgba(245,239,234,0.5)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </div>
+
+              <div style="display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:7px 13px;border-radius:999px;background:#3a0006;border:1px solid rgba(255,0,10,0.4);color:#ff000a;font-size:14px;font-weight:700">
+                <svg width="14" height="16" viewBox="0 0 16 18"><path d="M3 1h10M3 17h10M4 1c0 5 8 5 8 8s-8 3-8 8M12 1c0 5-8 5-8 8s8 3 8 8" stroke="#ff000a" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                2 portions left
+              </div>
+
+              <div style="display:flex;gap:9px;margin-top:18px">
+                <button onClick="{{gPropose}}" style="{{gProposeStyle}}"><svg width="17" height="17" viewBox="0 0 24 24"><path d="M7 7h11l-3-3M17 17H6l3 3" stroke="#1c1b19" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>Propose swap</button>
+                <div style="flex:1;padding:14px 8px;border-radius:15px;background:rgba(245,239,234,0.1);border:1px solid rgba(245,239,234,0.14);color:#f5efea;font-size:15px;font-weight:600;text-align:center;cursor:pointer">Message</div>
+              </div>
+
+              <div style="height:1px;background:rgba(245,239,234,0.12);margin:24px 0 0"></div>
+              <div style="font-size:13px;font-weight:600;color:rgba(245,239,234,0.45);margin:18px 0 12px">Why this is trusted</div>
+              <div style="display:flex;flex-direction:column;gap:11px;padding-bottom:30px">
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>6 photos across the whole cook — nothing hidden</div>
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>0.4 km away — meet in minutes</div>
+                <div style="display:flex;align-items:center;gap:11px;font-size:14.5px;color:rgba(245,239,234,0.8)"><div style="width:8px;height:8px;border-radius:999px;background:#7897d7"></div>★ 4.9 · 23 completed swaps, all reviewed</div>
+              </div>
+            </div>
+          </div>
+
+          <sc-if value="{{gProposed}}" hint-placeholder-val="{{false}}">
+            <div style="position:absolute;inset:0;background:linear-gradient(180deg,#1d2742 0%,#0e1426 60%,#080b16 100%);z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 30px">
+              <div style="width:76px;height:76px;border-radius:999px;background:#7897d7;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(120,151,215,0.45)"><svg width="36" height="36" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+              <div style="font-size:24px;font-weight:800;margin-top:20px;color:#f5efea;letter-spacing:-0.02em">Proposal sent to Maya</div>
+              <div style="font-size:14.5px;color:rgba(245,239,234,0.6);margin-top:9px;line-height:1.5;max-width:280px">She saw all six prep photos with your request. We'll suggest a halfway spot next.</div>
+              <div onClick="{{gReset}}" style="margin-top:26px;padding:13px 24px;border-radius:999px;background:rgba(245,239,234,0.12);border:1px solid rgba(245,239,234,0.18);font-size:15px;font-weight:700;color:#f5efea;cursor:pointer">Back to listing</div>
+            </div>
+          </sc-if>
+
+        </div>
+      </x-import>
+    </div>
+
+    <!-- notes column -->
+    <div style="flex:none;width:300px;padding-top:46px">
+      <div style="font-size:13px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:rgba(235,235,245,0.35);margin-bottom:16px">Photos build trust</div>
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#ff000a;flex-shrink:0;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3" stroke="#fff" stroke-width="1.9" fill="none" /><circle cx="12" cy="13" r="3.2" stroke="#fff" stroke-width="1.9" fill="none" /></svg></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Drop targets, not mockups</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Every frame here accepts a real image — drag one in and it persists.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#7897d7;flex-shrink:0"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Cover + full gallery</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">The card shows one hero shot and a count; the detail page lays out the whole set.</div></div></div>
+        <div style="display:flex;gap:12px"><div style="width:32px;height:32px;border-radius:9px;background:#dacf00;flex-shrink:0"></div><div><div style="font-size:14.5px;font-weight:700;color:#fff">Proof it's homemade</div><div style="font-size:13px;color:rgba(235,235,245,0.5);line-height:1.45;margin-top:2px">Prep shots across the whole cook are the PRD's first trust pillar.</div></div></div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1620,&quot;height&quot;:1180}}">
+class Component extends DCLogic {
+  state = {
+    create: { name: 'Thai green curry', cat: 'cooked', qty: 3, tags: ['Kid-friendly'], radius: 5, posted: false },
+    detail: { sheet: false, offer: null, done: false },
+    detail2: { sheet: false, offer: null, done: false },
+    detail3: { sheet: false, offer: null, done: false },
+    onboard: { method: 'email', contact: '', step: 0, interests: ['Chillies'] },
+    discover: { filter: 'all', notify: true },
+    chat: { draft: '', msgs: [
+      { from: 'them', text: "Hi! Yes the curry's still going — happy to swap 🙂" },
+      { from: 'me', text: "Amazing. I've got a fresh sourdough loaf today." },
+      { from: 'them', text: "Perfect, that works for me." },
+    ] },
+    review: { stars: 0, tags: [], submitted: false },
+    profile: { tab: 'listings' },
+    gallery: { proposed: false },
+  };
+
+  pushMsg(text) {
+    const t = (text || '').trim();
+    if (!t) return;
+    this.setState(s => ({ chat: { ...s.chat, draft: '', msgs: [...s.chat.msgs, { from: 'me', text: t }] } }));
+  }
+  toggleIn(key, field, val) {
+    this.setState(s => {
+      const arr = s[key][field], has = arr.includes(val);
+      return { [key]: { ...s[key], [field]: has ? arr.filter(x => x !== val) : [...arr, val] } };
+    });
+  }
+
+  up(key, patch) {
+    this.setState(s => ({ [key]: { ...s[key], ...(typeof patch === 'function' ? patch(s[key]) : patch) } }));
+  }
+  toggleTag(val) {
+    this.setState(s => {
+      const arr = s.create.tags, has = arr.includes(val);
+      return { create: { ...s.create, tags: has ? arr.filter(x => x !== val) : [...arr, val] } };
+    });
+  }
+
+  renderVals() {
+    const RED = '#ff000a', BLUE = '#7897d7', YELLOW = '#dacf00', INK = '#1c1b19';
+    const CAT = {
+      cooked: { label: 'Cooked meal', color: RED, unit: 'portions' },
+      produce: { label: 'Produce', color: BLUE, unit: 'bunches' },
+      preserve: { label: 'Preserve', color: YELLOW, unit: 'jars' },
+    };
+    const TAGS = ['Vegan', 'Kid-friendly', 'Contains nuts', 'Gluten-free', 'Spicy'];
+    const ITEMS = [
+      { id: 'sourdough', name: 'Sourdough loaf ×2', cat: 'cooked' },
+      { id: 'chillies', name: 'Homegrown chillies', cat: 'produce' },
+      { id: 'marmalade', name: 'Seville marmalade', cat: 'preserve' },
+    ];
+    const me = this;
+    const c = this.state.create;
+    const d = this.state.detail;
+    const d2 = this.state.detail2;
+    const d3 = this.state.detail3;
+
+    // light-theme category chip
+    const chip = k => {
+      const on = c.cat === k, color = CAT[k].color;
+      return {
+        onClick: () => me.up('create', { cat: k }),
+        style: {
+          flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8,
+          padding: '12px 6px', borderRadius: 14, fontSize: 14, fontWeight: 700, cursor: 'pointer',
+          color: on ? INK : '#6f6a63',
+          background: on ? color + '22' : '#fff',
+          border: '1.5px solid ' + (on ? color : 'rgba(0,0,0,0.08)'),
+          transition: 'all .15s',
+        },
+      };
+    };
+    const tagChip = active => ({
+      padding: '9px 14px', borderRadius: 999, fontSize: 13.5, fontWeight: 600, cursor: 'pointer',
+      border: '1px solid ' + (active ? INK : 'rgba(0,0,0,0.12)'),
+      background: active ? INK : '#fff',
+      color: active ? '#f5efea' : '#6f6a63',
+      transition: 'all .12s', whiteSpace: 'nowrap',
+    });
+
+    const canPost = c.name.trim().length > 0 && !!c.cat;
+    const postBtn = {
+      width: '100%', padding: '15px', borderRadius: 999, border: 'none',
+      fontSize: 16.5, fontWeight: 700, fontFamily: 'inherit', cursor: canPost ? 'pointer' : 'default',
+      background: canPost ? RED : 'rgba(0,0,0,0.1)', color: canPost ? '#fff' : '#a39d94', transition: 'all .15s',
+    };
+    const confirmBtn = {
+      width: 34, height: 34, borderRadius: 999, display: 'flex', alignItems: 'center', justifyContent: 'center',
+      cursor: canPost ? 'pointer' : 'default',
+      background: canPost ? RED : 'rgba(0,0,0,0.06)', transition: 'all .15s',
+    };
+
+    // detail offer items (dark theme)
+    const dItems = ITEMS.map(it => {
+      const on = d.offer === it.id, color = CAT[it.cat].color;
+      return {
+        name: it.name, catLabel: CAT[it.cat].label, dot: color, sel: on,
+        onClick: () => me.up('detail', { offer: it.id }),
+        style: {
+          display: 'flex', alignItems: 'center', gap: 12, padding: '12px 13px', borderRadius: 14,
+          background: on ? 'rgba(245,239,234,0.1)' : 'rgba(245,239,234,0.04)',
+          border: '1.5px solid ' + (on ? '#f5efea' : 'rgba(245,239,234,0.08)'), cursor: 'pointer', transition: 'all .15s',
+        },
+        radio: {
+          width: 22, height: 22, borderRadius: 999, flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center',
+          background: on ? RED : 'transparent', border: '2px solid ' + (on ? RED : 'rgba(245,239,234,0.25)'),
+        },
+      };
+    });
+    const dSendOn = !!d.offer;
+
+    const dItems2 = ITEMS.map(it => {
+      const on = d2.offer === it.id, color = CAT[it.cat].color;
+      return {
+        name: it.name, catLabel: CAT[it.cat].label, dot: color, sel: on,
+        onClick: () => me.up('detail2', { offer: it.id }),
+        style: {
+          display: 'flex', alignItems: 'center', gap: 12, padding: '12px 13px', borderRadius: 14,
+          background: on ? 'rgba(245,239,234,0.1)' : 'rgba(245,239,234,0.04)',
+          border: '1.5px solid ' + (on ? '#f5efea' : 'rgba(245,239,234,0.08)'), cursor: 'pointer', transition: 'all .15s',
+        },
+        radio: {
+          width: 22, height: 22, borderRadius: 999, flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center',
+          background: on ? BLUE : 'transparent', border: '2px solid ' + (on ? BLUE : 'rgba(245,239,234,0.25)'),
+        },
+      };
+    });
+    const d2SendOn = !!d2.offer;
+
+    const dItems3 = ITEMS.map(it => {
+      const on = d3.offer === it.id, color = CAT[it.cat].color;
+      return {
+        name: it.name, catLabel: CAT[it.cat].label, dot: color, sel: on,
+        onClick: () => me.up('detail3', { offer: it.id }),
+        style: {
+          display: 'flex', alignItems: 'center', gap: 12, padding: '12px 13px', borderRadius: 14,
+          background: on ? 'rgba(245,239,234,0.1)' : 'rgba(245,239,234,0.04)',
+          border: '1.5px solid ' + (on ? '#f5efea' : 'rgba(245,239,234,0.08)'), cursor: 'pointer', transition: 'all .15s',
+        },
+        radio: {
+          width: 22, height: 22, borderRadius: 999, flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center',
+          background: on ? YELLOW : 'transparent', border: '2px solid ' + (on ? YELLOW : 'rgba(245,239,234,0.25)'),
+        },
+      };
+    });
+    const d3SendOn = !!d3.offer;
+
+    // ───────── Onboarding ─────────
+    const ob = this.state.onboard;
+    const INTERESTS = ['Chillies', 'Fresh herbs', 'Sourdough', 'Jam & preserves', 'Garden veg', 'Curries', 'Eggs', 'Baking'];
+    const obMethodBtn = (k) => ({
+      onClick: () => me.up('onboard', { method: k }),
+      style: {
+        flex: 1, textAlign: 'center', padding: '11px', borderRadius: 12, fontSize: 14.5, fontWeight: 700, cursor: 'pointer',
+        background: ob.method === k ? INK : '#fff', color: ob.method === k ? '#f5efea' : '#6f6a63',
+        border: '1.5px solid ' + (ob.method === k ? INK : 'rgba(0,0,0,0.1)'), transition: 'all .12s',
+      },
+    });
+    const obInterestChips = INTERESTS.map(t => {
+      const on = ob.interests.includes(t);
+      return {
+        label: t, onClick: () => me.toggleIn('onboard', 'interests', t),
+        style: {
+          padding: '10px 15px', borderRadius: 999, fontSize: 14, fontWeight: 600, cursor: 'pointer', whiteSpace: 'nowrap',
+          border: '1.5px solid ' + (on ? RED : 'rgba(0,0,0,0.12)'), background: on ? RED + '18' : '#fff',
+          color: on ? INK : '#6f6a63', transition: 'all .12s',
+        },
+      };
+    });
+    const obCanNext = ob.step === 0 ? ob.contact.trim().length > 2 : ob.step === 2 ? ob.interests.length > 0 : true;
+    const obNextLabel = ['Continue', 'Use this area', 'Show me an example', 'Create my first listing'][ob.step];
+    const obNextBtn = {
+      width: '100%', padding: '15px', borderRadius: 999, border: 'none', fontSize: 16.5, fontWeight: 700, fontFamily: 'inherit',
+      cursor: obCanNext ? 'pointer' : 'default', background: obCanNext ? RED : 'rgba(0,0,0,0.1)',
+      color: obCanNext ? '#fff' : '#a39d94', transition: 'all .15s',
+    };
+
+    // ───────── Discover ─────────
+    const dv = this.state.discover;
+    const FEED = [
+      { name: 'Thai green curry', who: 'Maya', area: 'Greenford', dist: '0.4 km', cat: 'cooked', qty: '3 portions', tag: 'Made today' },
+      { name: 'Garden basil & mint', who: 'Dev', area: 'Hanwell', dist: '0.9 km', cat: 'produce', qty: '4 bunches', tag: 'Cut this morning' },
+      { name: 'Sourdough loaves', who: 'Tom', area: 'Greenford', dist: '1.1 km', cat: 'cooked', qty: '2 loaves', tag: 'Baked today' },
+      { name: 'Damson jam', who: 'Priya', area: 'Northfields', dist: '1.3 km', cat: 'preserve', qty: '6 jars', tag: 'Last summer' },
+      { name: 'Allotment tomatoes', who: 'Sam', area: 'Hanwell', dist: '1.6 km', cat: 'produce', qty: '800 g', tag: 'Picked today' },
+      { name: 'Seville marmalade', who: 'Ada', area: 'Ealing', dist: '2.0 km', cat: 'preserve', qty: '5 jars', tag: 'Small batch' },
+    ];
+    const dvFilters = [['all', 'All'], ['cooked', 'Cooked'], ['produce', 'Produce'], ['preserve', 'Preserve']];
+    const dvFilterChips = dvFilters.map(([k, label]) => ({
+      label, onClick: () => me.up('discover', { filter: k }),
+      style: {
+        padding: '8px 16px', borderRadius: 999, fontSize: 13.5, fontWeight: 700, cursor: 'pointer', whiteSpace: 'nowrap',
+        background: dv.filter === k ? INK : '#fff', color: dv.filter === k ? '#f5efea' : '#6f6a63',
+        border: '1.5px solid ' + (dv.filter === k ? INK : 'rgba(0,0,0,0.1)'), transition: 'all .12s',
+      },
+    }));
+    const dvCards = FEED.filter(f => dv.filter === 'all' || f.cat === dv.filter).map(f => {
+      const color = CAT[f.cat].color;
+      const onCream = f.cat === 'preserve' ? '#8a7f00' : color;
+      return {
+        name: f.name, meta: f.who + ' · ' + f.area, dist: f.dist, qty: f.qty, tag: f.tag, initial: f.who[0], catLabel: CAT[f.cat].label,
+        thumb: { width: 70, height: 70, borderRadius: 16, flexShrink: 0, background: 'linear-gradient(150deg,' + color + ',' + color + 'bb)', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 12px ' + color + '40' },
+        initialStyle: { fontFamily: "'Instrument Serif',serif", fontSize: 30, color: f.cat === 'preserve' ? '#2a2603' : '#f5efea' },
+        chip: { alignSelf: 'flex-start', fontSize: 11, fontWeight: 700, padding: '4px 10px', borderRadius: 999, background: color + '1f', color: onCream },
+      };
+    });
+    const dvToggle = {
+      width: 48, height: 28, borderRadius: 999, flexShrink: 0, cursor: 'pointer', padding: 3, display: 'flex',
+      background: dv.notify ? RED : 'rgba(0,0,0,0.14)', justifyContent: dv.notify ? 'flex-end' : 'flex-start', transition: 'all .15s',
+    };
+
+    // ───────── Chat ─────────
+    const ch = this.state.chat;
+    const chMsgs = ch.msgs.map(m => ({
+      text: m.text, mine: m.from === 'me',
+      row: { display: 'flex', justifyContent: m.from === 'me' ? 'flex-end' : 'flex-start' },
+      style: {
+        maxWidth: '78%', padding: '10px 14px', fontSize: 15, lineHeight: 1.45,
+        borderRadius: m.from === 'me' ? '18px 18px 5px 18px' : '18px 18px 18px 5px',
+        background: m.from === 'me' ? RED : '#fff', color: m.from === 'me' ? '#fff' : INK,
+        border: m.from === 'me' ? 'none' : '1px solid rgba(0,0,0,0.06)', boxShadow: '0 1px 2px rgba(0,0,0,0.03)',
+      },
+    }));
+    const chQuick = ['Sounds good 👍', 'What time works?', 'See you at the park!'].map(q => ({
+      label: q, onClick: () => me.pushMsg(q),
+      style: { padding: '8px 14px', borderRadius: 999, fontSize: 13.5, fontWeight: 600, cursor: 'pointer', whiteSpace: 'nowrap', background: '#fff', color: '#6f6a63', border: '1px solid rgba(0,0,0,0.1)' },
+    }));
+
+    // ───────── Review ─────────
+    const rv = this.state.review;
+    const rvStars = [1, 2, 3, 4, 5].map(n => ({ fill: n <= rv.stars ? '#dacf00' : 'rgba(0,0,0,0.12)', onClick: () => me.up('review', { stars: n }) }));
+    const rvTagChips = ['Friendly', 'On time', 'As described', 'Generous portions', 'Easy swap'].map(t => {
+      const on = rv.tags.includes(t);
+      return {
+        label: t, onClick: () => me.toggleIn('review', 'tags', t),
+        style: {
+          padding: '9px 14px', borderRadius: 999, fontSize: 13.5, fontWeight: 600, cursor: 'pointer', whiteSpace: 'nowrap',
+          border: '1px solid ' + (on ? INK : 'rgba(0,0,0,0.12)'), background: on ? INK : '#fff', color: on ? '#f5efea' : '#6f6a63', transition: 'all .12s',
+        },
+      };
+    });
+    const rvCan = rv.stars > 0;
+    const rvSubmitStyle = {
+      width: '100%', padding: '15px', borderRadius: 999, border: 'none', fontSize: 16.5, fontWeight: 700, fontFamily: 'inherit',
+      cursor: rvCan ? 'pointer' : 'default', background: rvCan ? RED : 'rgba(0,0,0,0.1)', color: rvCan ? '#fff' : '#a39d94', transition: 'all .15s',
+    };
+    const STAR_WORD = ['', 'Poor', 'Fair', 'Good', 'Great', 'Excellent'][rv.stars];
+
+    // ───────── Profile ─────────
+    const pf = this.state.profile;
+    const pfTab = (k) => ({
+      onClick: () => me.up('profile', { tab: k }),
+      style: { flex: 1, textAlign: 'center', padding: '12px', fontSize: 14.5, fontWeight: 700, cursor: 'pointer', color: pf.tab === k ? INK : '#a39d94', borderBottom: '2px solid ' + (pf.tab === k ? INK : 'transparent'), transition: 'all .12s' },
+    });
+    const PF_LISTINGS = [
+      { name: 'Thai green curry', cat: 'cooked', meta: '3 portions · active', slotId: 'listing-cover' },
+      { name: 'Seville marmalade', cat: 'preserve', meta: '5 jars · active', slotId: 'profile-marmalade' },
+      { name: 'Homegrown chillies', cat: 'produce', meta: '200 g · swapped', slotId: 'profile-chillies' },
+    ];
+    const pfListings = PF_LISTINGS.map(l => {
+      const color = CAT[l.cat].color;
+      return { name: l.name, meta: l.meta, catLabel: CAT[l.cat].label, slotId: l.slotId, thumbBg: 'linear-gradient(150deg,' + color + ',' + color + 'bb)' };
+    });
+    const PF_REVIEWS = [
+      { who: 'Dev', area: 'Hanwell', stars: 5, text: 'Lovely curry, exactly as described — and bang on time at the park.' },
+      { who: 'Priya', area: 'Northfields', stars: 5, text: 'Generous portions, super friendly. Would swap again any day.' },
+      { who: 'Tom', area: 'Greenford', stars: 4, text: 'Great food and an easy meet-up halfway. Thanks!' },
+    ];
+    const pfReviews = PF_REVIEWS.map(r => ({
+      who: r.who, area: r.area, text: r.text, initial: r.who[0],
+      stars: [1, 2, 3, 4, 5].map(n => ({ fill: n <= r.stars ? '#dacf00' : 'rgba(0,0,0,0.12)' })),
+    }));
+
+    // ───────── Rich-photo listing ─────────
+    const ga = this.state.gallery;
+    const gProposeStyle = { flex: 1.3, padding: '14px 8px', borderRadius: 15, border: 'none', background: '#f5efea', color: INK, fontSize: 15.5, fontWeight: 700, fontFamily: 'inherit', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 7 };
+
+    return {
+      cName: c.name, cSetName: e => me.up('create', { name: e.target.value }),
+      cCatCooked: chip('cooked'), cCatProduce: chip('produce'), cCatPreserve: chip('preserve'),
+      cQty: c.qty, cUnit: c.cat ? CAT[c.cat].unit : 'portions',
+      cInc: () => me.up('create', s => ({ qty: Math.min(20, s.qty + 1) })),
+      cDec: () => me.up('create', s => ({ qty: Math.max(1, s.qty - 1) })),
+      cTags: TAGS.map(t => ({ label: t, style: tagChip(c.tags.includes(t)), onClick: () => me.toggleTag(t) })),
+      cRadius: c.radius,
+      cRadInc: () => me.up('create', s => ({ radius: Math.min(20, s.radius + 1) })),
+      cRadDec: () => me.up('create', s => ({ radius: Math.max(1, s.radius - 1) })),
+      cPostStyle: postBtn, cPostLabel: canPost ? 'Post listing' : 'Add a name & category',
+      cConfirmStyle: confirmBtn, cConfirmTick: canPost ? '#fff' : '#a39d94',
+      cPost: canPost ? () => me.up('create', { posted: true }) : () => {},
+      cPosted: c.posted,
+      cPrevTitle: c.name.trim() || 'your listing',
+      cReset: () => me.up('create', { posted: false }),
+
+      dSheet: d.sheet, dDone: d.done,
+      dOpen: () => me.up('detail', { sheet: true }),
+      dClose: () => me.up('detail', { sheet: false }),
+      dItems,
+      dSendStyle: {
+        width: '100%', padding: '15px', borderRadius: 999, border: 'none',
+        fontSize: 16.5, fontWeight: 700, fontFamily: 'inherit', cursor: dSendOn ? 'pointer' : 'default',
+        background: dSendOn ? '#f5efea' : 'rgba(245,239,234,0.14)', color: dSendOn ? INK : 'rgba(245,239,234,0.4)', transition: 'all .15s',
+      },
+      dSend: dSendOn ? () => me.up('detail', { sheet: false, done: true }) : () => {},
+      dReset: () => me.up('detail', { sheet: false, offer: null, done: false }),
+
+      d2Sheet: d2.sheet, d2Done: d2.done,
+      d2Open: () => me.up('detail2', { sheet: true }),
+      d2Close: () => me.up('detail2', { sheet: false }),
+      d2Items: dItems2,
+      d2SendStyle: {
+        width: '100%', padding: '15px', borderRadius: 999, border: 'none',
+        fontSize: 16.5, fontWeight: 700, fontFamily: 'inherit', cursor: d2SendOn ? 'pointer' : 'default',
+        background: d2SendOn ? '#f5efea' : 'rgba(245,239,234,0.14)', color: d2SendOn ? INK : 'rgba(245,239,234,0.4)', transition: 'all .15s',
+      },
+      d2Send: d2SendOn ? () => me.up('detail2', { sheet: false, done: true }) : () => {},
+      d2Reset: () => me.up('detail2', { sheet: false, offer: null, done: false }),
+
+      d3Sheet: d3.sheet, d3Done: d3.done,
+      d3Open: () => me.up('detail3', { sheet: true }),
+      d3Close: () => me.up('detail3', { sheet: false }),
+      d3Items: dItems3,
+      d3SendStyle: {
+        width: '100%', padding: '15px', borderRadius: 999, border: 'none',
+        fontSize: 16.5, fontWeight: 700, fontFamily: 'inherit', cursor: d3SendOn ? 'pointer' : 'default',
+        background: d3SendOn ? '#f5efea' : 'rgba(245,239,234,0.14)', color: d3SendOn ? INK : 'rgba(245,239,234,0.4)', transition: 'all .15s',
+      },
+      d3Send: d3SendOn ? () => me.up('detail3', { sheet: false, done: true }) : () => {},
+      d3Reset: () => me.up('detail3', { sheet: false, offer: null, done: false }),
+
+      // onboarding
+      oStep: ob.step,
+      oStep0: ob.step === 0, oStep1: ob.step === 1, oStep2: ob.step === 2, oStep3: ob.step === 3,
+      oMethodEmail: obMethodBtn('email'), oMethodPhone: obMethodBtn('phone'),
+      oMethodIsEmail: ob.method === 'email',
+      oContact: ob.contact, oSetContact: e => me.up('onboard', { contact: e.target.value }),
+      oContactPlaceholder: ob.method === 'email' ? 'you@email.com' : '+44 7700 900000',
+      oInterests: obInterestChips,
+      oExample: ob.interests[0] || 'Chillies',
+      oNextBtn: obNextBtn, oNextLabel: obNextLabel,
+      oNext: obCanNext ? () => me.up('onboard', s => ({ step: s.step >= 3 ? 0 : s.step + 1 })) : () => {},
+      oBack: () => me.up('onboard', s => ({ step: Math.max(0, s.step - 1) })),
+      oShowBack: ob.step > 0,
+      oRestart: () => me.up('onboard', { step: 0 }),
+      oDot0: { width: ob.step === 0 ? 22 : 7, height: 7, borderRadius: 999, background: ob.step === 0 ? INK : 'rgba(0,0,0,0.18)', transition: 'all .2s' },
+      oDot1: { width: ob.step === 1 ? 22 : 7, height: 7, borderRadius: 999, background: ob.step === 1 ? INK : 'rgba(0,0,0,0.18)', transition: 'all .2s' },
+      oDot2: { width: ob.step === 2 ? 22 : 7, height: 7, borderRadius: 999, background: ob.step === 2 ? INK : 'rgba(0,0,0,0.18)', transition: 'all .2s' },
+      oDot3: { width: ob.step === 3 ? 22 : 7, height: 7, borderRadius: 999, background: ob.step === 3 ? INK : 'rgba(0,0,0,0.18)', transition: 'all .2s' },
+
+      // discover
+      dvFilters: dvFilterChips,
+      dvCards,
+      dvNotify: dv.notify, dvToggle, dvToggleClick: () => me.up('discover', { notify: !dv.notify }),
+
+      // chat
+      chMsgs, chQuick,
+      chDraft: ch.draft, chSetDraft: e => me.up('chat', { draft: e.target.value }),
+      chSend: () => me.pushMsg(ch.draft),
+
+      // review
+      rvStars, rvTagChips, rvWord: STAR_WORD,
+      rvNote: rv.note, rvSubmitStyle, rvCan,
+      rvSubmit: rvCan ? () => me.up('review', { submitted: true }) : () => {},
+      rvSubmitted: rv.submitted,
+      rvReset: () => me.up('review', { stars: 0, tags: [], submitted: false }),
+
+      // profile
+      pfTabListings: pfTab('listings'), pfTabReviews: pfTab('reviews'),
+      pfShowListings: pf.tab === 'listings', pfShowReviews: pf.tab === 'reviews',
+      pfListings, pfReviews,
+
+      // gallery
+      gProposeStyle,
+      gPropose: () => me.up('gallery', { proposed: true }),
+      gProposed: ga.proposed,
+      gReset: () => me.up('gallery', { proposed: false }),
+    };
+  }
+}
+</script>
+</body>
+</html>
